@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:27:29.081Z",
+  "generatedAt": "2026-11-30T11:35:24.464Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T11:26:39.663Z",
+            "checkedAt": "2026-11-30T11:34:26.688Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T11:26:40.361Z",
+            "checkedAt": "2026-11-30T11:34:27.545Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -131,7 +131,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T11:26:44.871Z",
+            "checkedAt": "2026-11-30T11:34:33.186Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "ab2053e96c2e8690a6c2e42f33253bd3843174cb",
@@ -156,7 +156,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T11:26:54.722Z",
+            "checkedAt": "2026-11-30T11:34:44.957Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "009ed89a4a09838245a3fdd2567de8459f7a1d25",
@@ -351,7 +351,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T11:27:18.477Z",
+            "checkedAt": "2026-11-30T11:35:11.184Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -370,7 +370,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T11:27:19.211Z",
+            "checkedAt": "2026-11-30T11:35:12.232Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -392,6 +392,23 @@
           "deployed": [],
           "inStaging": [],
           "pendingDeployment": [
+            {
+              "number": 10272,
+              "title": "Tuki Nekku-tilausten jäädytykselle",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-11-30T11:33:45Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10272",
+              "labels": [
+                "enhancement",
+                "oulu",
+                "not-visible"
+              ]
+            },
             {
               "number": 10327,
               "title": "Turun ja Oulun SFTP-integraatiot tarkistavat palvelimen host keyn",
@@ -491,7 +508,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-11-30T11:27:23.982Z",
+            "checkedAt": "2026-11-30T11:35:17.975Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -510,7 +527,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-11-30T11:27:24.672Z",
+            "checkedAt": "2026-11-30T11:35:18.920Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
