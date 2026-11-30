@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:43:49.267Z",
+  "generatedAt": "2026-11-30T05:51:12.844Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T05:43:04.393Z",
+            "checkedAt": "2026-11-30T05:50:05.061Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T05:43:05.087Z",
+            "checkedAt": "2026-11-30T05:50:05.949Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -67,7 +67,25 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10326,
+              "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-11-30T05:45:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10326",
+              "labels": [
+                "enhancement",
+                "core",
+                "not-visible"
+              ]
+            }
+          ]
         }
       }
     },
@@ -80,7 +98,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T05:43:10.792Z",
+            "checkedAt": "2026-11-30T05:50:14.956Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "ab2053e96c2e8690a6c2e42f33253bd3843174cb",
@@ -105,25 +123,197 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T05:43:19.563Z",
+            "checkedAt": "2026-11-30T05:50:25.370Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
-              "shortSha": "3247452",
-              "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
-              "date": "2026-11-26T22:11:08Z",
+              "sha": "009ed89a4a09838245a3fdd2567de8459f7a1d25",
+              "shortSha": "009ed89",
+              "message": "Merge pull request #2305 from Tampere/dependabot/submodules/evaka-b6e5c32",
+              "date": "2026-11-29T22:12:39Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
-              "shortSha": "f54408b",
-              "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
-              "date": "2026-11-26T14:41:00Z",
-              "author": "Joosakur"
+              "sha": "b6e5c32c5272bed60753a2c53cb12fbeb0cf32cb",
+              "shortSha": "b6e5c32",
+              "message": "Update dependency lefthook to v2.2.3 (#10357)",
+              "date": "2026-11-29T14:09:22Z",
+              "author": "renovate[bot]"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-11-30T05:50:25.370Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "009ed89a4a09838245a3fdd2567de8459f7a1d25",
+                "shortSha": "009ed89",
+                "message": "Merge pull request #2305 from Tampere/dependabot/submodules/evaka-b6e5c32",
+                "date": "2026-11-29T22:12:39Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "b6e5c32c5272bed60753a2c53cb12fbeb0cf32cb",
+                "shortSha": "b6e5c32",
+                "message": "Update dependency lefthook to v2.2.3 (#10357)",
+                "date": "2026-11-29T14:09:22Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-11-30T05:50:26.490Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-11-30T05:50:27.639Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-11-30T05:50:28.732Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-11-30T05:50:29.812Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-11-30T05:50:30.885Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-11-30T05:50:31.977Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-11-30T05:50:33.265Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-11-30T05:50:34.348Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "3247452c984292c2c2aea3559dacc94e70abc6e1",
+                "shortSha": "3247452",
+                "message": "Merge pull request #2303 from Tampere/dependabot/submodules/evaka-f54408b",
+                "date": "2026-11-26T22:11:08Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "f54408b59d3c0c0871f99cf94fe62de8ce4b2566",
+                "shortSha": "f54408b",
+                "message": "Merge pull request #10321 from espoon-voltti/child-document-edit-lock-fixes",
+                "date": "2026-11-26T14:41:00Z",
+                "author": "Joosakur"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
@@ -137,6 +327,22 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10325,
+              "title": "`DateTimeRange`-tyypit ja niiden käyttöönotto",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-11-27T06:57:39Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10325",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            },
             {
               "number": 10321,
               "title": "Parannetaan asiakirjojen muokkauksen vikasietoisuutta",
@@ -205,19 +411,20 @@
           ],
           "pendingDeployment": [
             {
-              "number": 10325,
-              "title": "`DateTimeRange`-tyypit ja niiden käyttöönotto",
+              "number": 10326,
+              "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
               "author": "akheron",
               "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-11-27T06:57:39Z",
+              "mergedAt": "2026-11-30T05:45:33Z",
               "repository": "espoon-voltti/evaka",
               "repoType": "core",
               "isBot": false,
               "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10325",
+              "url": "https://github.com/espoon-voltti/evaka/pull/10326",
               "labels": [
-                "tech",
-                "core"
+                "enhancement",
+                "core",
+                "not-visible"
               ]
             }
           ]
@@ -233,7 +440,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T05:43:37.095Z",
+            "checkedAt": "2026-11-30T05:50:54.958Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -252,7 +459,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T05:43:37.747Z",
+            "checkedAt": "2026-11-30T05:50:55.718Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -290,7 +497,25 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10326,
+              "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-11-30T05:45:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10326",
+              "labels": [
+                "enhancement",
+                "core",
+                "not-visible"
+              ]
+            }
+          ]
         }
       }
     },
@@ -303,7 +528,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-11-30T05:43:43.246Z",
+            "checkedAt": "2026-11-30T05:51:03.866Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -322,7 +547,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-11-30T05:43:43.961Z",
+            "checkedAt": "2026-11-30T05:51:04.712Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -360,7 +585,25 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10326,
+              "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-11-30T05:45:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10326",
+              "labels": [
+                "enhancement",
+                "core",
+                "not-visible"
+              ]
+            }
+          ]
         }
       }
     }
