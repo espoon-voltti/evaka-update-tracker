@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:21:00.121Z",
+  "generatedAt": "2026-11-30T07:33:01.063Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T07:19:53.707Z",
+            "checkedAt": "2026-11-30T07:31:49.165Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-11-30T07:19:54.534Z",
+            "checkedAt": "2026-11-30T07:31:49.939Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -68,6 +68,23 @@
             }
           ],
           "pendingDeployment": [
+            {
+              "number": 10328,
+              "title": "Arkistoitua lapsen asiakirjaa ei voi palauttaa edelliseen tilaan eikä arkistoida uudelleen",
+              "author": "tomuli",
+              "authorName": "Samuli Toivonen",
+              "mergedAt": "2026-11-30T07:20:37Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10328",
+              "labels": [
+                "bugfix",
+                "core",
+                "employee"
+              ]
+            },
             {
               "number": 10358,
               "title": "Upgrade vitest to v5 and @testing-library/jest-dom to v8",
@@ -114,7 +131,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T07:20:03.769Z",
+            "checkedAt": "2026-11-30T07:31:58.866Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "ab2053e96c2e8690a6c2e42f33253bd3843174cb",
@@ -139,7 +156,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-11-30T07:20:16.086Z",
+            "checkedAt": "2026-11-30T07:32:15.259Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "009ed89a4a09838245a3fdd2567de8459f7a1d25",
@@ -255,6 +272,23 @@
           ],
           "pendingDeployment": [
             {
+              "number": 10328,
+              "title": "Arkistoitua lapsen asiakirjaa ei voi palauttaa edelliseen tilaan eikä arkistoida uudelleen",
+              "author": "tomuli",
+              "authorName": "Samuli Toivonen",
+              "mergedAt": "2026-11-30T07:20:37Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10328",
+              "labels": [
+                "bugfix",
+                "core",
+                "employee"
+              ]
+            },
+            {
               "number": 10358,
               "title": "Upgrade vitest to v5 and @testing-library/jest-dom to v8",
               "author": "akheron",
@@ -300,7 +334,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T07:20:39.489Z",
+            "checkedAt": "2026-11-30T07:32:41.762Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -319,7 +353,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-11-30T07:20:40.364Z",
+            "checkedAt": "2026-11-30T07:32:42.919Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -421,7 +455,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-11-30T07:20:50.312Z",
+            "checkedAt": "2026-11-30T07:32:51.732Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -440,7 +474,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-11-30T07:20:51.063Z",
+            "checkedAt": "2026-11-30T07:32:52.546Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
