@@ -267,7 +267,9 @@ test.describe('Overview metric sparklines', () => {
     await expect(turku).toHaveAttribute('data-state', 'error');
     await expect(turku).toHaveText('Mittarit eivät saatavilla');
 
-    const tampere = cityMetrics(page, 'tampere');
+    // The card of the region shows Tampere, the first municipality of the region.
+    const tampere = cityMetrics(page, 'tampere-region');
+    await expect(tampere).toHaveAttribute('data-city-id', 'tampere');
     await expect(tampere).toHaveAttribute('data-state', 'ok');
     await expect(tampere.locator('.city-metric-value')).toHaveText(['–', '–']);
     await expect(tampere.locator('.city-metric-detail')).toHaveCount(0);
