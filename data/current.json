@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:03:09.997Z",
+  "generatedAt": "2026-12-01T10:20:35.591Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-01T10:02:04.559Z",
+            "checkedAt": "2026-12-01T10:19:14.822Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "b6e5c32c5272bed60753a2c53cb12fbeb0cf32cb",
-              "shortSha": "b6e5c32",
-              "message": "Update dependency lefthook to v2.2.3 (#10357)",
-              "date": "2026-11-29T14:09:22Z",
-              "author": "renovate[bot]"
+              "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+              "shortSha": "1d86881",
+              "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+              "date": "2026-11-30T15:19:09Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-01T10:02:05.346Z",
+            "checkedAt": "2026-12-01T10:19:22.043Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10359,
               "title": "Värien yhdenmukaistaminen - osa 1",
@@ -102,41 +101,9 @@
                 "core",
                 "employee"
               ]
-            },
-            {
-              "number": 10358,
-              "title": "Upgrade vitest to v5 and @testing-library/jest-dom to v8",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-11-30T06:47:49Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10358",
-              "labels": [
-                "dependencies",
-                "frontend"
-              ]
-            },
-            {
-              "number": 10326,
-              "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-11-30T05:45:33Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10326",
-              "labels": [
-                "enhancement",
-                "core",
-                "not-visible"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -150,7 +117,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-01T10:02:12.660Z",
+            "checkedAt": "2026-12-01T10:19:29.435Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "ab2053e96c2e8690a6c2e42f33253bd3843174cb",
@@ -175,7 +142,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-01T10:02:25.346Z",
+            "checkedAt": "2026-12-01T10:19:43.393Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -388,7 +355,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-01T10:02:55.602Z",
+            "checkedAt": "2026-12-01T10:20:17.452Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -407,7 +374,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-01T10:02:56.505Z",
+            "checkedAt": "2026-12-01T10:20:18.487Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -564,7 +531,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-01T10:03:02.541Z",
+            "checkedAt": "2026-12-01T10:20:26.788Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -583,7 +550,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-01T10:03:03.323Z",
+            "checkedAt": "2026-12-01T10:20:27.756Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
