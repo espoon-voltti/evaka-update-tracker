@@ -6,6 +6,7 @@ import { renderStatusBadge } from './status-badge.js';
 import { navigate, getQueryParam, setQueryParam } from '../router.js';
 import { escapeHtml, findStagingBranchInfo, countNonVisibleStagingCommits } from '../utils.js';
 import { renderCityMetrics, bindCityMetrics } from './city-metrics.js';
+import { municipalitiesOf } from '../metrics/municipalities.js';
 
 export function renderOverview(data, historyEvents = []) {
   if (!data || !data.cityGroups) {
@@ -154,7 +155,7 @@ function renderCityCard(city, historyEvents) {
     <div class="city-card" data-city-id="${city.id}">
       <h2>${escapeHtml(city.name)}</h2>
       ${countsHtml}
-      ${envSections.join('')}${renderCityMetrics(city.id)}
+      ${envSections.join('')}${renderCityMetrics(municipalitiesOf(city)[0].id)}
     </div>
   `;
 }

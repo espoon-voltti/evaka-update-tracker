@@ -14,6 +14,7 @@ import {
 import { loadMetricsSettings, saveMetricsSettings } from '../metrics/client.js';
 import { invalidateMetrics } from '../metrics/cache.js';
 import { ImportError, maskToken, parseImport } from '../metrics/import.js';
+import { allMunicipalities } from '../metrics/municipalities.js';
 
 function newScreen() {
   return {
@@ -99,7 +100,7 @@ function renderScreenForm(screen) {
 }
 
 function renderMetricsForm(cityGroups) {
-  const rows = cityGroups
+  const rows = allMunicipalities(cityGroups)
     .map((city) => {
       const { url, token } = loadMetricsSettings(city.id);
       return `
@@ -160,7 +161,7 @@ function renderImportForm() {
 }
 
 function cityName(cityGroups, cityId) {
-  return cityGroups.find((city) => city.id === cityId)?.name ?? cityId;
+  return allMunicipalities(cityGroups).find((city) => city.id === cityId)?.name ?? cityId;
 }
 
 function renderImportPreview(parsed, cityGroups) {
@@ -198,7 +199,7 @@ function renderImportPreview(parsed, cityGroups) {
 
 function parseImportForm(form, cityGroups) {
   const text = form.querySelector('.settings-import-text').value;
-  return text.trim() ? parseImport(text, cityGroups.map((city) => city.id)) : null;
+  return text.trim() ? parseImport(text, allMunicipalities(cityGroups).map((city) => city.id)) : null;
 }
 
 function showImportPreview(form, cityGroups) {

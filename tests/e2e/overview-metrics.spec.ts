@@ -244,7 +244,7 @@ test.describe('Overview metric sparklines', () => {
     await seedMetricsSettings(page, {
       espoo: { url: ESPOO_URL, token: 'old' },
       oulu: { url: OULU_URL, token: 'secret' },
-      'tampere-region': { url: TAMPERE_URL, token: 'secret' },
+      tampere: { url: TAMPERE_URL, token: 'secret' },
       turku: { url: TURKU_URL, token: 'secret' },
     });
     await mockMetricsEndpoint(page, { functionUrl: ESPOO_URL, token: 'new', files: {} });
@@ -267,7 +267,7 @@ test.describe('Overview metric sparklines', () => {
     await expect(turku).toHaveAttribute('data-state', 'error');
     await expect(turku).toHaveText('Mittarit eivät saatavilla');
 
-    const tampere = cityMetrics(page, 'tampere-region');
+    const tampere = cityMetrics(page, 'tampere');
     await expect(tampere).toHaveAttribute('data-state', 'ok');
     await expect(tampere.locator('.city-metric-value')).toHaveText(['–', '–']);
     await expect(tampere.locator('.city-metric-detail')).toHaveCount(0);
