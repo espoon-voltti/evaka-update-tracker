@@ -26,6 +26,7 @@ export class MetricsError extends Error {
 export function settingsKey(cityId: string): string;
 export function loadMetricsSettings(cityId: string): MetricsSettings;
 export function saveMetricsSettings(cityId: string, settings: MetricsSettings): void;
+export function migrateMetricsSettings(): void;
 export function lambdaError(status: number): MetricsError;
 export function filesUrl(baseUrl: string, from: number, to: number): string;
 export function joinDayFiles(files: ReadonlyArray<DayFile | null>, from: number, to: number): JoinedRange;

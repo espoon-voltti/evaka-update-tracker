@@ -18,6 +18,8 @@ const SEP_22 = Date.parse('2026-09-22T00:00:00Z');
 const OCT_6 = Date.parse('2026-10-06T00:00:00Z');
 const ESPOO_URL = 'https://espoo.lambda-url.eu-north-1.on.aws';
 const OULU_URL = 'https://oulu.lambda-url.eu-north-1.on.aws';
+const TAMPERE_URL = 'https://tampere.lambda-url.eu-west-1.on.aws';
+const NOKIA_URL = 'https://nokia.lambda-url.eu-west-1.on.aws';
 
 test.use({ timezoneId: 'Europe/Helsinki' });
 
@@ -153,6 +155,66 @@ test.describe('Metrics view', () => {
     await page.click('.metrics-range-btn[data-range="7d"]');
     await expect(page).toHaveURL(/#\/metrics\?range=7d&city=oulu$/);
     await expect(page.locator('.metrics-city-tab.active')).toHaveText('Oulu');
+  });
+
+  test('the Tampere region has a tab for each of its municipalities, and Tampere is the default', async ({ page, baseUrl }) => {
+    await seedMetricsSettings(page, {
+      espoo: { url: ESPOO_URL, token: 'secret' },
+      tampere: { url: TAMPERE_URL, token: 'secret' },
+      nokia: { url: NOKIA_URL, token: 'secret' },
+    });
+    await mockMetricsEndpoint(page, { functionUrl: ESPOO_URL, token: 'secret', files: {} });
+    await mockMetricsEndpoint(page, {
+      functionUrl: TAMPERE_URL,
+      token: 'secret',
+      files: { [dayKey(OCT_5)]: buildDayFile(OCT_5) },
+    });
+    const nokiaCalls = await mockMetricsEndpoint(page, {
+      functionUrl: NOKIA_URL,
+      token: 'secret',
+      files: { [dayKey(OCT_5)]: buildDayFile(OCT_5) },
+    });
+    await page.goto(`${baseUrl}/#/metrics?range=24h`);
+
+    // A city group that is one municipality has no second tab bar.
+    await expect(page.locator('.metrics-city-tab')).toHaveText(['Espoo', 'Tampereen seutu']);
+    await expect(page.locator('.metrics-municipality-tabs')).toHaveCount(0);
+
+    await page.click('.metrics-city-tab[data-city-id="tampere-region"]');
+    await expect(page.locator('.metrics-municipality-tab')).toHaveText([
+      'Tampere',
+      'Hämeenkyrö',
+      'Kangasala',
+      'Lempäälä',
+      'Nokia',
+      'Orivesi',
+      'Pirkkala',
+      'Vesilahti',
+      'Ylöjärvi',
+    ]);
+    await expect(page.locator('.metrics-municipality-tab.active')).toHaveText('Tampere');
+    const body = page.locator('.metrics-section .metrics-body');
+    await expect(page.locator('.metrics-section')).toHaveAttribute('data-city-id', 'tampere');
+    await expect(body).toHaveAttribute('data-state', 'ok');
+    expect(nokiaCalls.lambda).toBe(0);
+
+    await page.click('.metrics-municipality-tab[data-city-id="nokia"]');
+    await expect(page).toHaveURL(/#\/metrics\?range=24h&city=tampere-region&municipality=nokia$/);
+    await expect(page.locator('.metrics-city-tab.active')).toHaveText('Tampereen seutu');
+    await expect(page.locator('.metrics-municipality-tab.active')).toHaveText('Nokia');
+    await expect(page.locator('.metrics-section')).toHaveAttribute('data-city-id', 'nokia');
+    await expect(body).toHaveAttribute('data-state', 'ok');
+    expect(nokiaCalls.lambda).toBe(1);
+
+    // The range buttons keep the municipality.
+    await page.click('.metrics-range-btn[data-range="7d"]');
+    await expect(page).toHaveURL(/#\/metrics\?range=7d&city=tampere-region&municipality=nokia$/);
+    await expect(page.locator('.metrics-municipality-tab.active')).toHaveText('Nokia');
+
+    // A municipality without a Function URL has a tab that points to settings.
+    await page.click('.metrics-municipality-tab[data-city-id="orivesi"]');
+    await expect(body).toHaveAttribute('data-state', 'no-url');
+    await expect(body).toHaveText('Lisää kunnan funktion osoite ja tunniste asetuksissa.');
   });
 
   test('a slow response for the previous range does not replace the current one', async ({ page, baseUrl }) => {

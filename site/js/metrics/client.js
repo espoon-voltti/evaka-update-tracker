@@ -30,6 +30,21 @@ export function saveMetricsSettings(cityId, { url, token }) {
 }
 
 /**
+ * A browser that saved Tampere's settings while the whole region had one
+ * endpoint holds them under the id of the region. Moves them to Tampere,
+ * unless Tampere already has settings.
+ */
+export function migrateMetricsSettings() {
+  const legacyKey = settingsKey('tampere-region');
+  const legacy = localStorage.getItem(legacyKey);
+  if (legacy === null) return;
+  if (localStorage.getItem(settingsKey('tampere')) === null) {
+    localStorage.setItem(settingsKey('tampere'), legacy);
+  }
+  localStorage.removeItem(legacyKey);
+}
+
+/**
  * kind is 'unauthorized' (the Lambda refused the token) or 'unavailable'
  * (timeout, network error, 5xx or another unexpected response).
  */

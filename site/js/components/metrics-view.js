@@ -1,7 +1,8 @@
 /**
- * Operational metrics view (#/metrics?range=24h|7d|14d&city=<id>): one tab per
- * municipality that has a read Lambda URL in settings. Only the selected
- * municipality is fetched, by default the first one.
+ * Operational metrics view (#/metrics?range=24h|7d|14d&city=<id>&municipality=<id>):
+ * one tab per city group that has a read Lambda URL in settings, and under it
+ * one tab per municipality when the group has several. Only the selected
+ * municipality is fetched: by default the first municipality of the first group.
  */
 
 import { setQueryParam } from '../router.js';
@@ -11,6 +12,7 @@ import { loadMetrics, peekMetrics } from '../metrics/cache.js';
 import { RANGES, parseRange } from '../metrics/series.js';
 import { renderMetricCharts } from './metrics-charts.js';
 import { renderInvalidToken } from './city-metrics.js';
+import { municipalitiesOf } from '../metrics/municipalities.js';
 
 const POLL_INTERVAL = 60_000;
 let pollTimer = null;
@@ -22,13 +24,17 @@ function renderData(data, range) {
   return renderMetricCharts(data, range);
 }
 
-function renderBody(city, range) {
-  const { token } = loadMetricsSettings(city.id);
-  const state = peekMetrics(city.id, range);
+function renderBody(municipality, range) {
+  const { url, token } = loadMetricsSettings(municipality.id);
+  const state = peekMetrics(municipality.id, range);
   let stateName;
   let content;
 
-  if (!token) {
+  if (!url) {
+    stateName = 'no-url';
+    content =
+      '<p class="metrics-note">Lisää kunnan funktion osoite ja tunniste <a href="#/settings">asetuksissa</a>.</p>';
+  } else if (!token) {
     stateName = 'no-token';
     content = '<p class="metrics-note">Lisää kunnan tunniste <a href="#/settings">asetuksissa</a>.</p>';
   } else if (!state) {
@@ -53,18 +59,26 @@ function renderBody(city, range) {
 }
 
 function configuredCities(cityGroups) {
-  return cityGroups.filter((c) => loadMetricsSettings(c.id).url);
+  return cityGroups.filter((c) => municipalitiesOf(c).some((m) => loadMetricsSettings(m.id).url));
 }
 
-function selectedCity(configured, cityId) {
-  return configured.find((c) => c.id === cityId) ?? configured[0];
-}
-
-export function renderMetricsView(cityGroups, rangeKey, cityId) {
-  const range = parseRange(rangeKey);
+/** The selected city group and municipality, or nulls when no city group has a URL. */
+function selection(cityGroups, cityId, municipalityId) {
   const configured = configuredCities(cityGroups);
+  const city = configured.find((c) => c.id === cityId) ?? configured[0] ?? null;
+  const municipalities = city ? municipalitiesOf(city) : [];
+  const municipality = municipalities.find((m) => m.id === municipalityId) ?? municipalities[0] ?? null;
+  return { configured, city, municipalities, municipality };
+}
+
+function renderTab(className, href, id, name, current) {
+  return `<a class="${className}${current ? ' active' : ''}" href="${escapeHtml(href)}" data-city-id="${escapeHtml(id)}"${current ? ' aria-current="page"' : ''}>${escapeHtml(name)}</a>`;
+}
+
+export function renderMetricsView(cityGroups, rangeKey, cityId, municipalityId) {
+  const range = parseRange(rangeKey);
+  const { configured, city, municipalities, municipality } = selection(cityGroups, cityId, municipalityId);
   const unconfigured = cityGroups.filter((c) => !configured.includes(c));
-  const selected = selectedCity(configured, cityId);
 
   const rangeButtons = Object.values(RANGES)
     .map(
@@ -73,17 +87,27 @@ export function renderMetricsView(cityGroups, rangeKey, cityId) {
     )
     .join('');
 
-  const cityTabs = configured
-    .map((city) => {
-      const current = city === selected;
-      const href = `#/metrics?range=${range.key}&city=${encodeURIComponent(city.id)}`;
-      return `<a class="metrics-city-tab${current ? ' active' : ''}" href="${escapeHtml(href)}" data-city-id="${escapeHtml(city.id)}"${current ? ' aria-current="page"' : ''}>${escapeHtml(city.name)}</a>`;
-    })
-    .join('');
+  const cityHref = (c) => `#/metrics?range=${range.key}&city=${encodeURIComponent(c.id)}`;
+  const cityTabs = configured.map((c) => renderTab('metrics-city-tab', cityHref(c), c.id, c.name, c === city)).join('');
 
-  const section = selected
-    ? `<section class="metrics-section" data-city-id="${escapeHtml(selected.id)}" aria-label="${escapeHtml(selected.name)}">
-         ${renderBody(selected, range)}
+  const municipalityTabs =
+    municipalities.length > 1
+      ? `<nav class="metrics-municipality-tabs" aria-label="${escapeHtml(city.name)}">${municipalities
+          .map((m) =>
+            renderTab(
+              'metrics-municipality-tab',
+              `${cityHref(city)}&municipality=${encodeURIComponent(m.id)}`,
+              m.id,
+              m.name,
+              m === municipality
+            )
+          )
+          .join('')}</nav>`
+      : '';
+
+  const section = municipality
+    ? `<section class="metrics-section" data-city-id="${escapeHtml(municipality.id)}" aria-label="${escapeHtml(municipality.name)}">
+         ${renderBody(municipality, range)}
        </section>`
     : `<div class="empty-state metrics-no-url">
          Mittareiden osoitteita ei ole asetettu. Lisää kunnan funktion osoite ja tunniste
@@ -98,7 +122,8 @@ export function renderMetricsView(cityGroups, rangeKey, cityId) {
   return `
     <div class="metrics-view" data-range="${range.key}">
       <h2>Operatiiviset mittarit</h2>
-      ${selected ? `<nav class="metrics-city-tabs" aria-label="Kunta">${cityTabs}</nav>` : ''}
+      ${city ? `<nav class="metrics-city-tabs" aria-label="Kunta">${cityTabs}</nav>` : ''}
+      ${municipalityTabs}
       <div class="feature-toolbar" role="group" aria-label="Aikaväli">${rangeButtons}</div>
       ${section}
       ${notConfigured}
@@ -106,27 +131,28 @@ export function renderMetricsView(cityGroups, rangeKey, cityId) {
   `;
 }
 
-function refreshSection(city, range) {
+function refreshSection(municipality, range) {
   const section = document.querySelector(
-    `.metrics-view[data-range="${range.key}"] .metrics-section[data-city-id="${CSS.escape(city.id)}"]`
+    `.metrics-view[data-range="${range.key}"] .metrics-section[data-city-id="${CSS.escape(municipality.id)}"]`
   );
   if (!section) return;
-  section.querySelector('.metrics-body').outerHTML = renderBody(city, range);
+  section.querySelector('.metrics-body').outerHTML = renderBody(municipality, range);
 }
 
-function load(city, range) {
-  if (!loadMetricsSettings(city.id).token) return;
-  const before = peekMetrics(city.id, range);
-  loadMetrics(city.id, range).then((state) => {
-    if (state !== before) refreshSection(city, range);
+function load(municipality, range) {
+  const { url, token } = loadMetricsSettings(municipality.id);
+  if (!url || !token) return;
+  const before = peekMetrics(municipality.id, range);
+  loadMetrics(municipality.id, range).then((state) => {
+    if (state !== before) refreshSection(municipality, range);
   });
 }
 
-export function bindMetricsViewEvents(cityGroups, rangeKey, cityId) {
+export function bindMetricsViewEvents(cityGroups, rangeKey, cityId, municipalityId) {
   const view = document.querySelector('.metrics-view');
   if (!view) return;
   const range = parseRange(rangeKey);
-  const city = selectedCity(configuredCities(cityGroups), cityId);
+  const { municipality } = selection(cityGroups, cityId, municipalityId);
 
   view.querySelectorAll('.metrics-range-btn').forEach((button) => {
     button.addEventListener('click', () => setQueryParam('range', button.dataset.range));
@@ -134,14 +160,14 @@ export function bindMetricsViewEvents(cityGroups, rangeKey, cityId) {
 
   if (pollTimer !== null) clearInterval(pollTimer);
   pollTimer = null;
-  if (!city) return;
-  load(city, range);
+  if (!municipality) return;
+  load(municipality, range);
   pollTimer = setInterval(() => {
     if (!document.querySelector('.metrics-view')) {
       clearInterval(pollTimer);
       pollTimer = null;
       return;
     }
-    load(city, range);
+    load(municipality, range);
   }, POLL_INTERVAL);
 }

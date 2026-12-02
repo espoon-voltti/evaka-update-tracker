@@ -1,5 +1,7 @@
 import {
   settingsKey,
+  loadMetricsSettings,
+  migrateMetricsSettings,
   lambdaError,
   filesUrl,
   joinDayFiles,
@@ -112,5 +114,44 @@ describe('fetchFiles', () => {
     const error = await fetchFiles('espoo', from, to).catch((e) => e);
     expect(error).toBeInstanceOf(MetricsError);
     expect(error.kind).toBe('unauthorized');
+  });
+});
+
+describe('migrateMetricsSettings', () => {
+  const storage = new Map<string, string>();
+  const tampereSettings = JSON.stringify({ url: 'https://tampere.lambda-url.eu-west-1.on.aws/', token: 'secret' });
+
+  beforeEach(() => {
+    storage.clear();
+    vi.stubGlobal('localStorage', {
+      getItem: (k: string) => storage.get(k) ?? null,
+      setItem: (k: string, v: string) => storage.set(k, v),
+      removeItem: (k: string) => storage.delete(k),
+    });
+  });
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it('moves the settings of the region to Tampere', () => {
+    storage.set(settingsKey('tampere-region'), tampereSettings);
+    migrateMetricsSettings();
+    expect(loadMetricsSettings('tampere')).toEqual(JSON.parse(tampereSettings));
+    expect(storage.has(settingsKey('tampere-region'))).toBe(false);
+  });
+
+  it('keeps settings that Tampere already has', () => {
+    storage.set(settingsKey('tampere-region'), JSON.stringify({ url: 'https://old.example/', token: 'old' }));
+    storage.set(settingsKey('tampere'), tampereSettings);
+    migrateMetricsSettings();
+    expect(loadMetricsSettings('tampere')).toEqual(JSON.parse(tampereSettings));
+    expect(storage.has(settingsKey('tampere-region'))).toBe(false);
+  });
+
+  it('changes nothing when the region has no settings', () => {
+    storage.set(settingsKey('espoo'), tampereSettings);
+    migrateMetricsSettings();
+    expect([...storage.keys()]).toEqual([settingsKey('espoo')]);
   });
 });

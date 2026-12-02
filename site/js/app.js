@@ -7,6 +7,7 @@ import { renderOverview, bindOverviewEvents } from './components/overview.js';
 import { initCache, startAutoRefresh } from './auto-refresh.js';
 import { cacheBustUrl } from './utils.js';
 import { startScheduledScreens } from './scheduled-screens.js';
+import { migrateMetricsSettings } from './metrics/client.js';
 
 let currentData = null;
 const appEl = () => document.getElementById('app');
@@ -203,7 +204,7 @@ function handleFeatures(_params, queryParams) {
     });
 }
 
-// Route: Metrics (#/metrics)
+// Route: Metrics (#/metrics?range=<key>&city=<id>&municipality=<id>)
 function handleMetrics(_params, queryParams) {
   exitFullscreen();
   if (!currentData) {
@@ -214,8 +215,9 @@ function handleMetrics(_params, queryParams) {
   import('./components/metrics-view.js').then(({ renderMetricsView, bindMetricsViewEvents }) => {
     const range = queryParams?.get('range');
     const city = queryParams?.get('city');
-    renderView(renderMetricsView(currentData.cityGroups, range, city));
-    bindMetricsViewEvents(currentData.cityGroups, range, city);
+    const municipality = queryParams?.get('municipality');
+    renderView(renderMetricsView(currentData.cityGroups, range, city, municipality));
+    bindMetricsViewEvents(currentData.cityGroups, range, city, municipality);
     updateTabs('metrics');
   });
 }
@@ -290,6 +292,7 @@ setNotFound(() => navigate('/'));
 // Bootstrap
 async function init() {
   startScheduledScreens();
+  migrateMetricsSettings();
   await loadCurrentData();
   startRouter();
   await initCache();
