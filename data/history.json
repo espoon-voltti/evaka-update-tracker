@@ -1,6 +1,867 @@
 {
   "events": [
     {
+      "id": "2026-12-02T05:37:22.004Z_tampere-prod_wrapper",
+      "environmentId": "tampere-prod",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-02T05:37:22.004Z",
+      "previousCommit": {
+        "sha": "ab2053e96c2e8690a6c2e42f33253bd3843174cb",
+        "shortSha": "ab2053e",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+        "shortSha": "4e435d3",
+        "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
+        "date": "2026-11-30T22:13:39Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2306,
+          "title": "Build(deps): Bump evaka from `b6e5c32` to `1d86881`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T22:13:40Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2306",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        },
+        {
+          "number": 2305,
+          "title": "Build(deps): Bump evaka from `f54408b` to `b6e5c32`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-29T22:12:40Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2305",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        },
+        {
+          "number": 2303,
+          "title": "Bump evaka from `de1d072` to `f54408b`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T22:11:08Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2303",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        },
+        {
+          "number": 2299,
+          "title": "Bump valkey/valkey from 9.1-alpine to 9.2-alpine",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T11:22:13Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2299",
+          "labels": [
+            "dependencies",
+            "docker_compose"
+          ]
+        },
+        {
+          "number": 2284,
+          "title": "Build(deps): Bump hashicorp/aws from 6.69.1 to 6.71.0 in /infra/deploy",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T11:11:47Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2284",
+          "labels": [
+            "dependencies",
+            "terraform"
+          ]
+        },
+        {
+          "number": 2283,
+          "title": "Bump axios from 1.20.0 to 1.21.1 in /e2e",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T11:00:05Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2283",
+          "labels": [
+            "dependencies",
+            "javascript"
+          ]
+        },
+        {
+          "number": 2262,
+          "title": "Bump @types/node from 24.13.3 to 24.19.2 in /e2e",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T10:31:12Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2262",
+          "labels": [
+            "dependencies",
+            "javascript"
+          ]
+        },
+        {
+          "number": 2261,
+          "title": "Bump tsx from 4.23.13 to 4.23.15 in /e2e",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T10:10:35Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2261",
+          "labels": [
+            "dependencies",
+            "javascript"
+          ]
+        },
+        {
+          "number": 2260,
+          "title": "Bump brace-expansion from 2.1.4 to 2.1.7 in /e2e",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T08:43:29Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2260",
+          "labels": [
+            "dependencies",
+            "javascript"
+          ]
+        },
+        {
+          "number": 2243,
+          "title": "Bump adobe/s3mock from 5.2.2 to 5.2.3",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-26T08:17:54Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2243",
+          "labels": [
+            "dependencies",
+            "docker_compose"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-02T05:37:22.004Z_tampere-prod_core",
+      "environmentId": "tampere-prod",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-02T05:37:22.004Z",
+      "previousCommit": {
+        "sha": "de1d0729561d854b4b763f96db7b48a98617cef2",
+        "shortSha": "de1d072",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+        "shortSha": "1d86881",
+        "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+        "date": "2026-11-30T15:19:09Z",
+        "author": "Joosakur"
+      },
+      "includedPRs": [
+        {
+          "number": 10359,
+          "title": "Värien yhdenmukaistaminen - osa 1",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-11-30T15:19:10Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10359",
+          "labels": [
+            "breaking",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10272,
+          "title": "Tuki Nekku-tilausten jäädytykselle",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-11-30T11:33:45Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10272",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10327,
+          "title": "Turun ja Oulun SFTP-integraatiot tarkistavat palvelimen host keyn",
+          "author": "terolaakso-reaktor",
+          "authorName": null,
+          "mergedAt": "2026-11-30T08:11:19Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10327",
+          "labels": [
+            "enhancement",
+            "turku",
+            "oulu",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10329,
+          "title": "Täytettävän asiakirjan push-ilmoitus avaa lomakkeen suoraan muokkaustilaan",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-11-30T07:37:35Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10329",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen"
+          ]
+        },
+        {
+          "number": 10328,
+          "title": "Arkistoitua lapsen asiakirjaa ei voi palauttaa edelliseen tilaan eikä arkistoida uudelleen",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-11-30T07:20:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10328",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10358,
+          "title": "Upgrade vitest to v5 and @testing-library/jest-dom to v8",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-11-30T06:47:49Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10358",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10345,
+          "title": "Update spring boot to v4.2.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T06:43:55Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10345",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10343,
+          "title": "Update flyway to v13.13.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T06:20:40Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10343",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10354,
+          "title": "Update postgres Docker tag to v19",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:49:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10354",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10353,
+          "title": "Update dependency redis to v6.4.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:48:54Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10353",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10346,
+          "title": "Update Yarn to v4.19.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:48:16Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10346",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10344,
+          "title": "Update sentry-javascript monorepo to v11.17.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:47:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10344",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10342,
+          "title": "Update flyingsaucer to v10.8.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:46:49Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10342",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10341,
+          "title": "Update dependency dd-trace to v6.27.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:46:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10341",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10340,
+          "title": "Update dependency com.github.kagkarlsson:db-scheduler to v17.2.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-30T05:46:13Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10340",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10326,
+          "title": "Korjauksia VTJ:n kotikunnan käsittelyyn",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-11-30T05:45:33Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10326",
+          "labels": [
+            "enhancement",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10357,
+          "title": "Update dependency lefthook to v2.2.3",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-29T14:09:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10357",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10356,
+          "title": "Update dependency software.amazon.awssdk:bom to v2.59.8",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-29T01:58:15Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10356",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10352,
+          "title": "Update dependency oxlint to v1.95.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-29T01:55:10Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10352",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10355,
+          "title": "Update dependency chart.js to v4.6.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-29T01:54:24Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10355",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10350,
+          "title": "Update dependency org.postgresql:postgresql to v42.7.15",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T17:05:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10350",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10349,
+          "title": "Update dependency @tanstack/react-query to v5.108.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T17:02:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10349",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10351,
+          "title": "Update dependency oxfmt to v0.80.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T17:02:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10351",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10338,
+          "title": "Update dependency terser to v5.51.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T06:34:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10338",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10348,
+          "title": "Update dependency node-forge to v1.4.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T06:33:41Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10348",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10339,
+          "title": "Update Gradle to v9.9.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:53:59Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10339",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10337,
+          "title": "Update dependency software.amazon.awssdk:bom to v2.59.7",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:52:28Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10337",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10333,
+          "title": "Update dependency ch.qos.logback.access:logback-access-tomcat to v2.0.16",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:50:21Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10333",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10336,
+          "title": "Update dependency rollup to v4.68.8",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:48:25Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10336",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10334,
+          "title": "Update dependency com.datadoghq:dd-java-agent to v1.69.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:48:01Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10334",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10335,
+          "title": "Update dependency oxlint-tsgolint to v7.0.2008",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:47:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10335",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10331,
+          "title": "Update dependency @tanstack/react-query to v5.108.3",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:47:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10331",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10332,
+          "title": "Update dependency @testing-library/user-event to v14.6.13",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:46:15Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10332",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10330,
+          "title": "Update actions/dependency-review-action action to v5.0.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-11-28T02:46:08Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10330",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10325,
+          "title": "`DateTimeRange`-tyypit ja niiden käyttöönotto",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-11-27T06:57:39Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10325",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10321,
+          "title": "Parannetaan asiakirjojen muokkauksen vikasietoisuutta",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-11-26T14:41:01Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10321",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10322,
+          "title": "Oulun Fabric-siirron aikaikkuna 5 vuoteen alkulatausta varten",
+          "author": "terolaakso-reaktor",
+          "authorName": null,
+          "mergedAt": "2026-11-26T11:35:39Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10322",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10323,
+          "title": "Audit-lokitusten päivityksiä: maksumuutokset, palvelusetelikertoimet ja hyvityskorjaukset",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-11-26T10:57:20Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10323",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10324,
+          "title": "Lomavarausten poiston audit-lokituksen päivitys",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-11-26T10:53:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10324",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10320,
+          "title": "Perhesuhteiden audit-lokituksen päivitykset",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-11-26T10:50:35Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10320",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-01T10:58:37.848Z_oulu-prod_core",
       "environmentId": "oulu-prod",
       "cityGroupId": "oulu",
