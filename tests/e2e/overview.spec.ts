@@ -37,6 +37,14 @@ test.describe('Overview — City cards', () => {
     await expect(prTracks).toHaveCount(0);
   });
 
+  test('Tampere region card is titled with Tampere', async ({ page, baseUrl }) => {
+    await page.goto(`${baseUrl}/#/`);
+    await page.waitForSelector('.city-grid');
+
+    const tampereCard = page.locator('.city-card[data-city-id="tampere-region"]');
+    await expect(tampereCard.locator('h2')).toHaveText('Tampere');
+  });
+
   test('Clicking a city card navigates to city detail page', async ({ page, baseUrl }) => {
     await page.goto(`${baseUrl}/#/`);
     await page.waitForSelector('.city-grid');

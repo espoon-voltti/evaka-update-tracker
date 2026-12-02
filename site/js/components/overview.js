@@ -151,11 +151,12 @@ function renderCityCard(city, historyEvents) {
     </div>
   `;
 
+  const municipality = municipalitiesOf(city)[0];
   return `
     <div class="city-card" data-city-id="${city.id}">
-      <h2>${escapeHtml(city.name)}</h2>
+      <h2>${escapeHtml(municipality.name)}</h2>
       ${countsHtml}
-      ${envSections.join('')}${renderCityMetrics(municipalitiesOf(city)[0].id)}
+      ${envSections.join('')}${renderCityMetrics(municipality.id)}
     </div>
   `;
 }
