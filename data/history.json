@@ -1,6 +1,185 @@
 {
   "events": [
     {
+      "id": "2026-12-03T21:48:26.004Z_turku-staging_core",
+      "environmentId": "turku-staging",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-03T21:48:26.004Z",
+      "previousCommit": {
+        "sha": "48a2128ec19cd64ad9557247c430eea01699a6bd",
+        "shortSha": "48a2128",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "03d88dd294635a3c6c239cd715f4396a28e08580",
+        "shortSha": "03d88dd",
+        "message": "Merge pull request #10374 from espoon-voltti/turku-preschool-decision-paper-application-text",
+        "date": "2026-12-03T14:31:23Z",
+        "author": "Joosakur"
+      },
+      "includedPRs": [
+        {
+          "number": 10374,
+          "title": "Lisätään päätökseen maininta osoitetusta esiopetuspaikasta ",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-03T14:31:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10374",
+          "labels": [
+            "enhancement",
+            "turku",
+            "citizen"
+          ]
+        },
+        {
+          "number": 10368,
+          "title": "Add preview environments for labelled pull requests",
+          "author": "ilja-git",
+          "authorName": null,
+          "mergedAt": "2026-12-03T12:46:46Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10368",
+          "labels": [
+            "no-changelog",
+            "preview"
+          ]
+        },
+        {
+          "number": 10315,
+          "title": "Merkitään yksikön kalenterissa tähdellä läsnäoloajat, jotka on kirjattu tai muokattu jälkikäteen",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-12-03T09:54:03Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10315",
+          "labels": [
+            "enhancement",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10319,
+          "title": "Korjauksia henkilökunnan läsnäolojen muokkaukseen",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-12-03T08:43:39Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10319",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10363,
+          "title": "Uudelleenlatauspainike PWA:n virhenäkymään, kun käyttäjätietojen haku epäonnistuu",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-12-03T08:39:38Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10363",
+          "labels": [
+            "bugfix",
+            "core",
+            "citizen"
+          ]
+        },
+        {
+          "number": 10370,
+          "title": "Yksilöllisten perustelujen asettelu päätöksillä",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-03T08:16:12Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10370",
+          "labels": [
+            "enhancement",
+            "turku",
+            "citizen",
+            "employee"
+          ]
+        },
+        {
+          "number": 10364,
+          "title": "Päivittäisen varhaiskasvatusajan asettaminen saattoi heittää virheen",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-03T08:15:57Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10364",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10371,
+          "title": "Update dependency tar to v8.0.2 [SECURITY]",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-03T06:08:47Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10371",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10365,
+          "title": "Update dependency tar to v8 [SECURITY]",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-03T05:56:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10365",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-03T21:40:37.169Z_oulu-staging_core",
       "environmentId": "oulu-staging",
       "cityGroupId": "oulu",
