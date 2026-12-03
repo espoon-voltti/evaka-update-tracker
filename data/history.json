@@ -1,6 +1,121 @@
 {
   "events": [
     {
+      "id": "2026-12-03T07:08:09.193Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-03T07:08:09.193Z",
+      "previousCommit": {
+        "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+        "shortSha": "4e435d3",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "0034cddf465427e7f4d548ae2554af1f58d41e64",
+        "shortSha": "0034cdd",
+        "message": "Merge pull request #2308 from Tampere/dependabot/submodules/evaka-48a2128",
+        "date": "2026-12-03T03:14:33Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2308,
+          "title": "Build(deps): Bump evaka from `1d86881` to `48a2128`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-03T03:14:34Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2308",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
+      "id": "2026-12-03T07:08:09.193Z_tampere-test_core",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-03T07:08:09.193Z",
+      "previousCommit": {
+        "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+        "shortSha": "1d86881",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "48a2128ec19cd64ad9557247c430eea01699a6bd",
+        "shortSha": "48a2128",
+        "message": "Merge pull request #10369 from espoon-voltti/oulu-fabric-retry",
+        "date": "2026-12-02T13:54:10Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10369,
+          "title": "Oulun Fabric-siirtojen uudelleenlähetys virhetilanteissa",
+          "author": "terolaakso-reaktor",
+          "authorName": null,
+          "mergedAt": "2026-12-02T13:54:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10369",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10366,
+          "title": "Siirretään spec-tiedostojen relevantti sisältö developer guideen",
+          "author": "terolaakso-reaktor",
+          "authorName": null,
+          "mergedAt": "2026-12-02T10:33:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10366",
+          "labels": [
+            "no-changelog"
+          ]
+        },
+        {
+          "number": 10361,
+          "title": "Värien yhdenmukaistaminen: osa 2 / refaktorointia",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-02T07:20:15Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10361",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-03T02:13:10.820Z_espoo-staging_core",
       "environmentId": "espoo-staging",
       "cityGroupId": "espoo",
