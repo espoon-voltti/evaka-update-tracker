@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:18:49.361Z",
+  "generatedAt": "2026-12-04T10:26:11.550Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-04T10:18:15.222Z",
+            "checkedAt": "2026-12-04T10:25:34.549Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-04T10:18:16.051Z",
+            "checkedAt": "2026-12-04T10:25:35.365Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -63,7 +63,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-04T10:18:17.325Z",
+            "checkedAt": "2026-12-04T10:25:37.207Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -88,7 +88,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-04T10:18:28.372Z",
+            "checkedAt": "2026-12-04T10:25:48.841Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f9273402c3adcfb64429c05395c58cd1046993f9",
@@ -220,7 +220,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-04T10:18:44.810Z",
+            "checkedAt": "2026-12-04T10:26:05.434Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -239,7 +239,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-04T10:18:45.690Z",
+            "checkedAt": "2026-12-04T10:26:06.454Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -273,7 +273,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-04T10:18:47.376Z",
+            "checkedAt": "2026-12-04T10:26:08.899Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -292,7 +292,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-04T10:18:48.188Z",
+            "checkedAt": "2026-12-04T10:26:09.889Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -313,7 +313,25 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10377,
+              "title": "Kunnallisten ja palvelusetelipäätösten sovellettujen oikeusohjeiden erot",
+              "author": "Joosakur",
+              "authorName": "Joosa Kurvinen",
+              "mergedAt": "2026-12-04T10:25:02Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10377",
+              "labels": [
+                "enhancement",
+                "turku",
+                "citizen"
+              ]
+            }
+          ]
         }
       }
     }
