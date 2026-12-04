@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "id": "2026-12-04T11:11:51.203Z_oulu-staging_core",
+      "environmentId": "oulu-staging",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-04T11:11:51.203Z",
+      "previousCommit": {
+        "sha": "03d88dd294635a3c6c239cd715f4396a28e08580",
+        "shortSha": "03d88dd",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "3d096649538d4d0bb01943fd9bd856c27ada9a12",
+        "shortSha": "3d09664",
+        "message": "Merge pull request #10372 from espoon-voltti/agents-work",
+        "date": "2026-12-04T10:25:32Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10372,
+          "title": "Otetaan käyttöön evakan oma AGENTS.md",
+          "author": "terolaakso-reaktor",
+          "authorName": null,
+          "mergedAt": "2026-12-04T10:25:33Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10372",
+          "labels": [
+            "no-changelog"
+          ]
+        },
+        {
+          "number": 10377,
+          "title": "Kunnallisten ja palvelusetelipäätösten sovellettujen oikeusohjeiden erot",
+          "author": "Joosakur",
+          "authorName": null,
+          "mergedAt": "2026-12-04T10:25:02Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10377",
+          "labels": [
+            "enhancement",
+            "turku",
+            "citizen"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-04T10:15:01.928Z_espoo-prod_core",
       "environmentId": "espoo-prod",
       "cityGroupId": "espoo",
