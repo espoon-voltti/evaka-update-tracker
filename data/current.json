@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:09:11.046Z",
+  "generatedAt": "2026-12-04T10:15:44.527Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-04T10:08:33.306Z",
+            "checkedAt": "2026-12-04T10:14:58.592Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "48a2128ec19cd64ad9557247c430eea01699a6bd",
-              "shortSha": "48a2128",
-              "message": "Merge pull request #10369 from espoon-voltti/oulu-fabric-retry",
-              "date": "2026-12-02T13:54:10Z",
-              "author": "terolaakso-reaktor"
+              "sha": "03d88dd294635a3c6c239cd715f4396a28e08580",
+              "shortSha": "03d88dd",
+              "message": "Merge pull request #10374 from espoon-voltti/turku-preschool-decision-paper-application-text",
+              "date": "2026-12-03T14:31:23Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-04T10:08:34.010Z",
+            "checkedAt": "2026-12-04T10:15:01.928Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10315,
               "title": "Merkitään yksikön kalenterissa tähdellä läsnäoloajat, jotka on kirjattu tai muokattu jälkikäteen",
@@ -101,25 +100,9 @@
                 "core",
                 "citizen"
               ]
-            },
-            {
-              "number": 10364,
-              "title": "Päivittäisen varhaiskasvatusajan asettaminen saattoi heittää virheen",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-03T08:15:57Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10364",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -133,7 +116,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-04T10:08:37.689Z",
+            "checkedAt": "2026-12-04T10:15:05.762Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -158,7 +141,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-04T10:08:47.827Z",
+            "checkedAt": "2026-12-04T10:15:16.075Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f9273402c3adcfb64429c05395c58cd1046993f9",
@@ -290,15 +273,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-04T10:09:02.072Z",
+            "checkedAt": "2026-12-04T10:15:31.104Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "48a2128ec19cd64ad9557247c430eea01699a6bd",
-              "shortSha": "48a2128",
-              "message": "Merge pull request #10369 from espoon-voltti/oulu-fabric-retry",
-              "date": "2026-12-02T13:54:10Z",
-              "author": "terolaakso-reaktor"
+              "sha": "03d88dd294635a3c6c239cd715f4396a28e08580",
+              "shortSha": "03d88dd",
+              "message": "Merge pull request #10374 from espoon-voltti/turku-preschool-decision-paper-application-text",
+              "date": "2026-12-03T14:31:23Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -309,7 +292,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-04T10:09:02.886Z",
+            "checkedAt": "2026-12-04T10:15:34.301Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -328,8 +311,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10315,
               "title": "Merkitään yksikön kalenterissa tähdellä läsnäoloajat, jotka on kirjattu tai muokattu jälkikäteen",
@@ -381,25 +363,9 @@
                 "core",
                 "citizen"
               ]
-            },
-            {
-              "number": 10364,
-              "title": "Päivittäisen varhaiskasvatusajan asettaminen saattoi heittää virheen",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-03T08:15:57Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10364",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -413,15 +379,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-04T10:09:06.507Z",
+            "checkedAt": "2026-12-04T10:15:37.942Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "48a2128ec19cd64ad9557247c430eea01699a6bd",
-              "shortSha": "48a2128",
-              "message": "Merge pull request #10369 from espoon-voltti/oulu-fabric-retry",
-              "date": "2026-12-02T13:54:10Z",
-              "author": "terolaakso-reaktor"
+              "sha": "03d88dd294635a3c6c239cd715f4396a28e08580",
+              "shortSha": "03d88dd",
+              "message": "Merge pull request #10374 from espoon-voltti/turku-preschool-decision-paper-application-text",
+              "date": "2026-12-03T14:31:23Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -432,7 +398,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-04T10:09:07.386Z",
+            "checkedAt": "2026-12-04T10:15:41.102Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -451,8 +417,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10374,
               "title": "Lisätään päätökseen maininta osoitetusta esiopetuspaikasta ",
@@ -539,25 +504,9 @@
                 "citizen",
                 "employee"
               ]
-            },
-            {
-              "number": 10364,
-              "title": "Päivittäisen varhaiskasvatusajan asettaminen saattoi heittää virheen",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-03T08:15:57Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10364",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
