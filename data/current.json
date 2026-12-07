@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:51:11.128Z",
+  "generatedAt": "2026-12-07T11:57:49.741Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-07T11:50:20.513Z",
+            "checkedAt": "2026-12-07T11:56:54.211Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-07T11:50:21.320Z",
+            "checkedAt": "2026-12-07T11:56:55.239Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -81,7 +81,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-07T11:50:25.681Z",
+            "checkedAt": "2026-12-07T11:56:59.549Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -106,14 +106,14 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-07T11:50:35.346Z",
+            "checkedAt": "2026-12-07T11:57:11.475Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
-              "shortSha": "21d357e",
-              "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
-              "date": "2026-12-06T22:12:09Z",
-              "author": "github-actions[bot]"
+              "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
+              "shortSha": "33b93ba",
+              "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
+              "date": "2026-12-07T11:39:34Z",
+              "author": "akheron"
             },
             "coreCommit": {
               "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
@@ -123,16 +123,187 @@
               "author": "renovate[bot]"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-07T11:57:11.475Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
+                "shortSha": "33b93ba",
+                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
+                "date": "2026-12-07T11:39:34Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-07T11:57:12.719Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-07T11:57:14.057Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-07T11:57:15.288Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-07T11:57:16.698Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-07T11:57:18.003Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-07T11:57:19.368Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-07T11:57:20.648Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-07T11:57:22.034Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "21d357ec7816778ddbc24a72f59654c7c43fc36c",
+                "shortSha": "21d357e",
+                "message": "Merge pull request #2311 from Tampere/dependabot/submodules/evaka-1ad74f6",
+                "date": "2026-12-06T22:12:09Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
+                "shortSha": "1ad74f6",
+                "message": "Update dependency rollup to v4.69.2 (#10408)",
+                "date": "2026-12-06T14:22:54Z",
+                "author": "renovate[bot]"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
         "wrapper": {
           "repository": "Tampere/trevaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 2313,
               "title": "Compare VTJ queries with the DVV basic info query",
@@ -146,7 +317,8 @@
               "url": "https://github.com/Tampere/trevaka/pull/2313",
               "labels": []
             }
-          ]
+          ],
+          "pendingDeployment": []
         },
         "core": {
           "repository": "espoon-voltti/evaka",
@@ -270,7 +442,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-07T11:51:00.495Z",
+            "checkedAt": "2026-12-07T11:57:39.332Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -289,7 +461,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-07T11:51:01.270Z",
+            "checkedAt": "2026-12-07T11:57:40.315Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -341,7 +513,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-07T11:51:05.704Z",
+            "checkedAt": "2026-12-07T11:57:44.531Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -360,7 +532,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-07T11:51:06.558Z",
+            "checkedAt": "2026-12-07T11:57:45.376Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
