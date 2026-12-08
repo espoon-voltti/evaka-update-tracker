@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:44:42.034Z",
+  "generatedAt": "2026-12-08T05:48:39.742Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-08T05:43:46.769Z",
+            "checkedAt": "2026-12-08T05:47:44.080Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-08T05:43:47.752Z",
+            "checkedAt": "2026-12-08T05:47:44.984Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -114,7 +114,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-08T05:43:52.593Z",
+            "checkedAt": "2026-12-08T05:47:50.003Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -139,7 +139,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-08T05:44:04.212Z",
+            "checkedAt": "2026-12-08T05:48:01.389Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "98303c3399d2e72a759d4ba0a8c4832916adb4a7",
@@ -156,180 +156,8 @@
               "author": "akheron"
             }
           },
-          "versionMismatch": true,
-          "mismatchDetails": [
-            {
-              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-              "checkedAt": "2026-12-08T05:44:04.212Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "98303c3399d2e72a759d4ba0a8c4832916adb4a7",
-                "shortSha": "98303c3",
-                "message": "Merge pull request #2314 from Tampere/dependabot/submodules/evaka-2c96643",
-                "date": "2026-12-07T22:12:18Z",
-                "author": "github-actions[bot]"
-              },
-              "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.hameenkyro.fi",
-              "checkedAt": "2026-12-08T05:44:05.745Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.kangasala.fi",
-              "checkedAt": "2026-12-08T05:44:06.960Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.lempaala.fi",
-              "checkedAt": "2026-12-08T05:44:08.238Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.nokiankaupunki.fi",
-              "checkedAt": "2026-12-08T05:44:09.457Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.orivesi.fi",
-              "checkedAt": "2026-12-08T05:44:10.687Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.pirkkala.fi",
-              "checkedAt": "2026-12-08T05:44:11.914Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.vesilahti.fi",
-              "checkedAt": "2026-12-08T05:44:13.388Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            },
-            {
-              "instanceDomain": "test-evaka.ylojarvi.fi",
-              "checkedAt": "2026-12-08T05:44:14.695Z",
-              "status": "ok",
-              "wrapperCommit": {
-                "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
-                "shortSha": "33b93ba",
-                "message": "Merge pull request #2313 from Tampere/vtj-dvv-compare",
-                "date": "2026-12-07T11:39:34Z",
-                "author": "akheron"
-              },
-              "coreCommit": {
-                "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-                "shortSha": "1ad74f6",
-                "message": "Update dependency rollup to v4.69.2 (#10408)",
-                "date": "2026-12-06T14:22:54Z",
-                "author": "renovate[bot]"
-              }
-            }
-          ]
+          "versionMismatch": false,
+          "mismatchDetails": []
         }
       ],
       "prTracks": {
@@ -507,7 +335,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-08T05:44:30.404Z",
+            "checkedAt": "2026-12-08T05:48:27.755Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -526,7 +354,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-08T05:44:31.390Z",
+            "checkedAt": "2026-12-08T05:48:28.809Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -611,7 +439,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-08T05:44:36.412Z",
+            "checkedAt": "2026-12-08T05:48:33.890Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -630,7 +458,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-08T05:44:37.228Z",
+            "checkedAt": "2026-12-08T05:48:34.785Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
