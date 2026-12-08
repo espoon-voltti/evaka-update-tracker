@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:02:37.110Z",
+  "generatedAt": "2026-12-08T02:11:59.527Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-08T02:01:41.334Z",
+            "checkedAt": "2026-12-08T02:10:53.244Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,15 +29,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-08T02:01:42.186Z",
+            "checkedAt": "2026-12-08T02:10:54.109Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "1ad74f6fbd95f52907f7dc767a3392f2b6dfb938",
-              "shortSha": "1ad74f6",
-              "message": "Update dependency rollup to v4.69.2 (#10408)",
-              "date": "2026-12-06T14:22:54Z",
-              "author": "renovate[bot]"
+              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+              "shortSha": "2c96643",
+              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+              "date": "2026-12-07T12:54:06Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -49,8 +49,7 @@
         "core": {
           "repository": "espoon-voltti/evaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 10410,
               "title": "TypeScript-koodin linttauksen nopeutus",
@@ -101,7 +100,8 @@
                 "citizen"
               ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -114,7 +114,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-08T02:01:47.370Z",
+            "checkedAt": "2026-12-08T02:11:06.812Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
@@ -139,7 +139,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-08T02:01:58.898Z",
+            "checkedAt": "2026-12-08T02:11:18.884Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "33b93ba2883d9bb6365c9f231545079b481ff668",
@@ -336,7 +336,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-08T02:02:25.120Z",
+            "checkedAt": "2026-12-08T02:11:47.245Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -355,7 +355,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-08T02:02:26.470Z",
+            "checkedAt": "2026-12-08T02:11:48.413Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -440,7 +440,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-08T02:02:31.380Z",
+            "checkedAt": "2026-12-08T02:11:53.643Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -459,7 +459,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-08T02:02:32.422Z",
+            "checkedAt": "2026-12-08T02:11:54.510Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
