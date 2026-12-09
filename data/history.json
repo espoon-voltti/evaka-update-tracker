@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "id": "2026-12-09T05:41:11.437Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-09T05:41:11.437Z",
+      "previousCommit": {
+        "sha": "98303c3399d2e72a759d4ba0a8c4832916adb4a7",
+        "shortSha": "98303c3",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+        "shortSha": "5daad73",
+        "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+        "date": "2026-12-08T11:00:10Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 2315,
+          "title": "Disable DVV/VTJ comparison in production",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-08T11:00:11Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/Tampere/trevaka/pull/2315",
+          "labels": []
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-08T10:09:21.422Z_espoo-prod_core",
       "environmentId": "espoo-prod",
       "cityGroupId": "espoo",
