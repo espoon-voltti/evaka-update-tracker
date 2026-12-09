@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:48:50.516Z",
+  "generatedAt": "2026-12-09T10:56:08.487Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-09T10:48:11.048Z",
+            "checkedAt": "2026-12-09T10:55:13.391Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-09T10:48:11.758Z",
+            "checkedAt": "2026-12-09T10:55:14.143Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -63,32 +63,204 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-09T10:48:12.843Z",
+            "checkedAt": "2026-12-09T10:55:15.358Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
-              "shortSha": "4e435d3",
-              "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
-              "date": "2026-11-30T22:13:39Z",
-              "author": "github-actions[bot]"
+              "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+              "shortSha": "5daad73",
+              "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+              "date": "2026-12-08T11:00:10Z",
+              "author": "akheron"
             },
             "coreCommit": {
-              "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
-              "shortSha": "1d86881",
-              "message": "Merge pull request #10359 from espoon-voltti/single-theme",
-              "date": "2026-11-30T15:19:09Z",
-              "author": "Joosakur"
+              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+              "shortSha": "2c96643",
+              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+              "date": "2026-12-07T12:54:06Z",
+              "author": "akheron"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-09T10:55:15.358Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+                "shortSha": "5daad73",
+                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+                "date": "2026-12-08T11:00:10Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+                "shortSha": "2c96643",
+                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+                "date": "2026-12-07T12:54:06Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-09T10:55:16.364Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+                "shortSha": "5daad73",
+                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+                "date": "2026-12-08T11:00:10Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+                "shortSha": "2c96643",
+                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+                "date": "2026-12-07T12:54:06Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "evaka.kangasala.fi",
+              "checkedAt": "2026-12-09T10:55:17.449Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+                "shortSha": "5daad73",
+                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+                "date": "2026-12-08T11:00:10Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+                "shortSha": "2c96643",
+                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+                "date": "2026-12-07T12:54:06Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "evaka.lempaala.fi",
+              "checkedAt": "2026-12-09T10:55:18.477Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+                "shortSha": "4e435d3",
+                "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
+                "date": "2026-11-30T22:13:39Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+                "shortSha": "1d86881",
+                "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+                "date": "2026-11-30T15:19:09Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-09T10:55:19.778Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+                "shortSha": "5daad73",
+                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+                "date": "2026-12-08T11:00:10Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+                "shortSha": "2c96643",
+                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+                "date": "2026-12-07T12:54:06Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "evaka.orivesi.fi",
+              "checkedAt": "2026-12-09T10:55:20.854Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+                "shortSha": "4e435d3",
+                "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
+                "date": "2026-11-30T22:13:39Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+                "shortSha": "1d86881",
+                "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+                "date": "2026-11-30T15:19:09Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "evaka.pirkkala.fi",
+              "checkedAt": "2026-12-09T10:55:21.836Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+                "shortSha": "4e435d3",
+                "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
+                "date": "2026-11-30T22:13:39Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+                "shortSha": "1d86881",
+                "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+                "date": "2026-11-30T15:19:09Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "evaka.vesilahti.fi",
+              "checkedAt": "2026-12-09T10:55:22.938Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+                "shortSha": "5daad73",
+                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
+                "date": "2026-12-08T11:00:10Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+                "shortSha": "2c96643",
+                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
+                "date": "2026-12-07T12:54:06Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-09T10:55:24.008Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "4e435d30b2211165d31545353766463e37e3dbc6",
+                "shortSha": "4e435d3",
+                "message": "Merge pull request #2306 from Tampere/dependabot/submodules/evaka-1d86881",
+                "date": "2026-11-30T22:13:39Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1d86881b11b09ec04cb98458377b019ba0d5aa6e",
+                "shortSha": "1d86881",
+                "message": "Merge pull request #10359 from espoon-voltti/single-theme",
+                "date": "2026-11-30T15:19:09Z",
+                "author": "Joosakur"
+              }
+            }
+          ]
         },
         {
           "id": "tampere-test",
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-09T10:48:22.373Z",
+            "checkedAt": "2026-12-09T10:55:39.997Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -112,8 +284,7 @@
       "prTracks": {
         "wrapper": {
           "repository": "Tampere/trevaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 2315,
               "title": "Disable DVV/VTJ comparison in production",
@@ -141,6 +312,7 @@
               "labels": []
             }
           ],
+          "inStaging": [],
           "pendingDeployment": [
             {
               "number": 2316,
@@ -159,8 +331,7 @@
         },
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10410,
               "title": "TypeScript-koodin linttauksen nopeutus",
@@ -210,94 +381,9 @@
                 "core",
                 "citizen"
               ]
-            },
-            {
-              "number": 10315,
-              "title": "Merkitään yksikön kalenterissa tähdellä läsnäoloajat, jotka on kirjattu tai muokattu jälkikäteen",
-              "author": "ohinkinen",
-              "authorName": "Olli-Heikki Inkinen",
-              "mergedAt": "2026-12-03T09:54:03Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10315",
-              "labels": [
-                "enhancement",
-                "core",
-                "employee"
-              ]
-            },
-            {
-              "number": 10319,
-              "title": "Korjauksia henkilökunnan läsnäolojen muokkaukseen",
-              "author": "ohinkinen",
-              "authorName": "Olli-Heikki Inkinen",
-              "mergedAt": "2026-12-03T08:43:39Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10319",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee",
-                "employee-mobile"
-              ]
-            },
-            {
-              "number": 10363,
-              "title": "Uudelleenlatauspainike PWA:n virhenäkymään, kun käyttäjätietojen haku epäonnistuu",
-              "author": "tomuli",
-              "authorName": "Samuli Toivonen",
-              "mergedAt": "2026-12-03T08:39:38Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10363",
-              "labels": [
-                "bugfix",
-                "core",
-                "citizen"
-              ]
-            },
-            {
-              "number": 10364,
-              "title": "Päivittäisen varhaiskasvatusajan asettaminen saattoi heittää virheen",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-03T08:15:57Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10364",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee"
-              ]
-            },
-            {
-              "number": 10361,
-              "title": "Värien yhdenmukaistaminen: osa 2 / refaktorointia",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-02T07:20:15Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10361",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -311,7 +397,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-09T10:48:47.130Z",
+            "checkedAt": "2026-12-09T10:56:04.230Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -330,7 +416,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-09T10:48:47.857Z",
+            "checkedAt": "2026-12-09T10:56:05.314Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -364,7 +450,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-09T10:48:48.933Z",
+            "checkedAt": "2026-12-09T10:56:06.779Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -383,7 +469,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-09T10:48:49.557Z",
+            "checkedAt": "2026-12-09T10:56:07.449Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
