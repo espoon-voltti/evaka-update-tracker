@@ -1,6 +1,67 @@
 {
   "events": [
     {
+      "id": "2026-12-10T02:10:54.779Z_espoo-staging_core",
+      "environmentId": "espoo-staging",
+      "cityGroupId": "espoo",
+      "detectedAt": "2026-12-10T02:10:54.779Z",
+      "previousCommit": {
+        "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+        "shortSha": "2c96643",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+        "shortSha": "1b6c37d",
+        "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+        "date": "2026-12-09T12:19:49Z",
+        "author": "ohinkinen"
+      },
+      "includedPRs": [
+        {
+          "number": 10367,
+          "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-12-09T12:19:50Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10367",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10415,
+          "title": "Korjataan huoltajan postinumero Ylöjärven esiopetuksen tiedonsiirto-queryssä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-09T11:57:52Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10415",
+          "labels": [
+            "bugfix",
+            "seutu",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-09T10:55:39.997Z_tampere-prod_wrapper",
       "environmentId": "tampere-prod",
       "cityGroupId": "tampere-region",
@@ -31246,61 +31307,6 @@
       "environmentId": "turku-staging",
       "cityGroupId": "turku",
       "detectedAt": "2026-11-10T04:05:53.497Z",
-      "previousCommit": {
-        "sha": "d0a23e6ff8702d86e8b6688a520dff8adc2035fb",
-        "shortSha": "d0a23e6",
-        "message": "",
-        "date": "",
-        "author": ""
-      },
-      "newCommit": {
-        "sha": "d17343b3be67a81357a2c5e4777ddf79c152ced8",
-        "shortSha": "d17343b",
-        "message": "Merge pull request #10201 from espoon-voltti/renovate/tslib-2.x",
-        "date": "2026-11-09T10:04:53Z",
-        "author": "tomuli"
-      },
-      "includedPRs": [
-        {
-          "number": 10201,
-          "title": "Update dependency tslib to v2.9.1",
-          "author": "renovate[bot]",
-          "authorName": null,
-          "mergedAt": "2026-11-09T10:04:54Z",
-          "repository": "espoon-voltti/evaka",
-          "repoType": "core",
-          "isBot": true,
-          "isHidden": true,
-          "url": "https://github.com/espoon-voltti/evaka/pull/10201",
-          "labels": [
-            "dependencies"
-          ]
-        },
-        {
-          "number": 10199,
-          "title": "Update dependency pipx:reuse to v6.3.0",
-          "author": "renovate[bot]",
-          "authorName": null,
-          "mergedAt": "2026-11-09T10:04:01Z",
-          "repository": "espoon-voltti/evaka",
-          "repoType": "core",
-          "isBot": true,
-          "isHidden": true,
-          "url": "https://github.com/espoon-voltti/evaka/pull/10199",
-          "labels": [
-            "dependencies"
-          ]
-        }
-      ],
-      "repoType": "core",
-      "isDefaultBranch": true,
-      "branch": null
-    },
-    {
-      "id": "2026-11-10T02:09:38.952Z_espoo-staging_core",
-      "environmentId": "espoo-staging",
-      "cityGroupId": "espoo",
-      "detectedAt": "2026-11-10T02:09:38.952Z",
       "previousCommit": {
         "sha": "d0a23e6ff8702d86e8b6688a520dff8adc2035fb",
         "shortSha": "d0a23e6",
