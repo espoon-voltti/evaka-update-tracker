@@ -1,6 +1,121 @@
 {
   "events": [
     {
+      "id": "2026-12-10T04:45:46.137Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-10T04:45:46.137Z",
+      "previousCommit": {
+        "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
+        "shortSha": "5daad73",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+        "shortSha": "200a224",
+        "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+        "date": "2026-12-09T22:11:24Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2317,
+          "title": "Build(deps): Bump evaka from `2c96643` to `1b6c37d`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-09T22:11:25Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2317",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        },
+        {
+          "number": 2316,
+          "title": "Use the municipality's own state bucket in tf.sh",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-09T06:53:13Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/Tampere/trevaka/pull/2316",
+          "labels": []
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
+      "id": "2026-12-10T04:45:46.137Z_tampere-test_core",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-10T04:45:46.137Z",
+      "previousCommit": {
+        "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
+        "shortSha": "2c96643",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+        "shortSha": "1b6c37d",
+        "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+        "date": "2026-12-09T12:19:49Z",
+        "author": "ohinkinen"
+      },
+      "includedPRs": [
+        {
+          "number": 10367,
+          "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-12-09T12:19:50Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10367",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10415,
+          "title": "Korjataan huoltajan postinumero Ylöjärven esiopetuksen tiedonsiirto-queryssä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-09T11:57:52Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10415",
+          "labels": [
+            "bugfix",
+            "seutu",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-10T02:10:54.779Z_espoo-staging_core",
       "environmentId": "espoo-staging",
       "cityGroupId": "espoo",
