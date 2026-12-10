@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:59:00.251Z",
+  "generatedAt": "2026-12-10T10:10:24.208Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T09:58:23.920Z",
+            "checkedAt": "2026-12-10T10:09:44.247Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T09:58:24.937Z",
+            "checkedAt": "2026-12-10T10:09:45.145Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -101,7 +101,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T09:58:27.338Z",
+            "checkedAt": "2026-12-10T10:09:47.788Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -126,7 +126,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T09:58:38.753Z",
+            "checkedAt": "2026-12-10T10:09:59.364Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
@@ -240,15 +240,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T09:58:53.177Z",
+            "checkedAt": "2026-12-10T10:10:14.432Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-              "shortSha": "2c96643",
-              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-              "date": "2026-12-07T12:54:06Z",
-              "author": "akheron"
+              "sha": "c3d6c14209a5ff1f43b3a55a5131f7736a23987b",
+              "shortSha": "c3d6c14",
+              "message": "Merge pull request #10360 from espoon-voltti/notification-back-navigation",
+              "date": "2026-12-10T04:47:32Z",
+              "author": "ohinkinen"
             }
           },
           "versionMismatch": false,
@@ -259,7 +259,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T09:58:54.228Z",
+            "checkedAt": "2026-12-10T10:10:16.584Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -278,8 +278,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10360,
               "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
@@ -317,6 +316,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -330,15 +330,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-10T09:58:56.839Z",
+            "checkedAt": "2026-12-10T10:10:19.070Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-              "shortSha": "2c96643",
-              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-              "date": "2026-12-07T12:54:06Z",
-              "author": "akheron"
+              "sha": "c3d6c14209a5ff1f43b3a55a5131f7736a23987b",
+              "shortSha": "c3d6c14",
+              "message": "Merge pull request #10360 from espoon-voltti/notification-back-navigation",
+              "date": "2026-12-10T04:47:32Z",
+              "author": "ohinkinen"
             }
           },
           "versionMismatch": false,
@@ -349,7 +349,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-10T09:58:57.726Z",
+            "checkedAt": "2026-12-10T10:10:21.507Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -368,8 +368,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10360,
               "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
@@ -407,6 +406,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
