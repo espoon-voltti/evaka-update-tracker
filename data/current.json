@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:45:53.999Z",
+  "generatedAt": "2026-12-10T04:53:37.757Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T04:45:15.954Z",
+            "checkedAt": "2026-12-10T04:53:04.901Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T04:45:16.832Z",
+            "checkedAt": "2026-12-10T04:53:05.668Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -70,7 +70,25 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10360,
+              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
+              "author": "Wnt",
+              "authorName": "Jonni Madekivi",
+              "mergedAt": "2026-12-10T04:47:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
+              "labels": [
+                "bugfix",
+                "core",
+                "citizen"
+              ]
+            }
+          ]
         }
       }
     },
@@ -83,7 +101,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T04:45:19.054Z",
+            "checkedAt": "2026-12-10T04:53:07.882Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -108,7 +126,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T04:45:30.618Z",
+            "checkedAt": "2026-12-10T04:53:18.802Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
@@ -129,7 +147,7 @@
           "mismatchDetails": [
             {
               "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-              "checkedAt": "2026-12-10T04:45:30.618Z",
+              "checkedAt": "2026-12-10T04:53:18.802Z",
               "status": "ok",
               "wrapperCommit": {
                 "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
@@ -148,64 +166,64 @@
             },
             {
               "instanceDomain": "test-evaka.hameenkyro.fi",
-              "checkedAt": "2026-12-10T04:45:31.910Z",
+              "checkedAt": "2026-12-10T04:53:20.029Z",
               "status": "ok",
               "wrapperCommit": {
-                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-                "shortSha": "5daad73",
-                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-                "date": "2026-12-08T11:00:10Z",
-                "author": "akheron"
+                "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+                "shortSha": "200a224",
+                "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+                "date": "2026-12-09T22:11:24Z",
+                "author": "github-actions[bot]"
               },
               "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
+                "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+                "shortSha": "1b6c37d",
+                "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+                "date": "2026-12-09T12:19:49Z",
+                "author": "ohinkinen"
               }
             },
             {
               "instanceDomain": "test-evaka.kangasala.fi",
-              "checkedAt": "2026-12-10T04:45:33.216Z",
+              "checkedAt": "2026-12-10T04:53:21.269Z",
               "status": "ok",
               "wrapperCommit": {
-                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-                "shortSha": "5daad73",
-                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-                "date": "2026-12-08T11:00:10Z",
-                "author": "akheron"
+                "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+                "shortSha": "200a224",
+                "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+                "date": "2026-12-09T22:11:24Z",
+                "author": "github-actions[bot]"
               },
               "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
+                "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+                "shortSha": "1b6c37d",
+                "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+                "date": "2026-12-09T12:19:49Z",
+                "author": "ohinkinen"
               }
             },
             {
               "instanceDomain": "test-evaka.lempaala.fi",
-              "checkedAt": "2026-12-10T04:45:34.501Z",
+              "checkedAt": "2026-12-10T04:53:22.480Z",
               "status": "ok",
               "wrapperCommit": {
-                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-                "shortSha": "5daad73",
-                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-                "date": "2026-12-08T11:00:10Z",
-                "author": "akheron"
+                "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+                "shortSha": "200a224",
+                "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+                "date": "2026-12-09T22:11:24Z",
+                "author": "github-actions[bot]"
               },
               "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
+                "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+                "shortSha": "1b6c37d",
+                "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+                "date": "2026-12-09T12:19:49Z",
+                "author": "ohinkinen"
               }
             },
             {
               "instanceDomain": "test-evaka.nokiankaupunki.fi",
-              "checkedAt": "2026-12-10T04:45:35.765Z",
+              "checkedAt": "2026-12-10T04:53:23.725Z",
               "status": "ok",
               "wrapperCommit": {
                 "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -224,7 +242,7 @@
             },
             {
               "instanceDomain": "test-evaka.orivesi.fi",
-              "checkedAt": "2026-12-10T04:45:36.952Z",
+              "checkedAt": "2026-12-10T04:53:24.876Z",
               "status": "ok",
               "wrapperCommit": {
                 "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -243,45 +261,45 @@
             },
             {
               "instanceDomain": "test-evaka.pirkkala.fi",
-              "checkedAt": "2026-12-10T04:45:38.166Z",
+              "checkedAt": "2026-12-10T04:53:26.119Z",
               "status": "ok",
               "wrapperCommit": {
-                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-                "shortSha": "5daad73",
-                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-                "date": "2026-12-08T11:00:10Z",
-                "author": "akheron"
+                "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+                "shortSha": "200a224",
+                "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+                "date": "2026-12-09T22:11:24Z",
+                "author": "github-actions[bot]"
               },
               "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
+                "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+                "shortSha": "1b6c37d",
+                "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+                "date": "2026-12-09T12:19:49Z",
+                "author": "ohinkinen"
               }
             },
             {
               "instanceDomain": "test-evaka.vesilahti.fi",
-              "checkedAt": "2026-12-10T04:45:39.427Z",
+              "checkedAt": "2026-12-10T04:53:27.287Z",
               "status": "ok",
               "wrapperCommit": {
-                "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-                "shortSha": "5daad73",
-                "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-                "date": "2026-12-08T11:00:10Z",
-                "author": "akheron"
+                "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+                "shortSha": "200a224",
+                "message": "Merge pull request #2317 from Tampere/dependabot/submodules/evaka-1b6c37d",
+                "date": "2026-12-09T22:11:24Z",
+                "author": "github-actions[bot]"
               },
               "coreCommit": {
-                "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-                "shortSha": "2c96643",
-                "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-                "date": "2026-12-07T12:54:06Z",
-                "author": "akheron"
+                "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+                "shortSha": "1b6c37d",
+                "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+                "date": "2026-12-09T12:19:49Z",
+                "author": "ohinkinen"
               }
             },
             {
               "instanceDomain": "test-evaka.ylojarvi.fi",
-              "checkedAt": "2026-12-10T04:45:40.662Z",
+              "checkedAt": "2026-12-10T04:53:28.551Z",
               "status": "ok",
               "wrapperCommit": {
                 "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -363,7 +381,25 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10360,
+              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
+              "author": "Wnt",
+              "authorName": "Jonni Madekivi",
+              "mergedAt": "2026-12-10T04:47:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
+              "labels": [
+                "bugfix",
+                "core",
+                "citizen"
+              ]
+            }
+          ]
         }
       }
     },
@@ -376,7 +412,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T04:45:48.594Z",
+            "checkedAt": "2026-12-10T04:53:31.991Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -395,7 +431,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T04:45:49.566Z",
+            "checkedAt": "2026-12-10T04:53:32.943Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -417,6 +453,23 @@
           "deployed": [],
           "inStaging": [],
           "pendingDeployment": [
+            {
+              "number": 10360,
+              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
+              "author": "Wnt",
+              "authorName": "Jonni Madekivi",
+              "mergedAt": "2026-12-10T04:47:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
+              "labels": [
+                "bugfix",
+                "core",
+                "citizen"
+              ]
+            },
             {
               "number": 10367,
               "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
@@ -449,7 +502,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-10T04:45:51.419Z",
+            "checkedAt": "2026-12-10T04:53:35.038Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -468,7 +521,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-10T04:45:52.321Z",
+            "checkedAt": "2026-12-10T04:53:35.970Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -490,6 +543,23 @@
           "deployed": [],
           "inStaging": [],
           "pendingDeployment": [
+            {
+              "number": 10360,
+              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
+              "author": "Wnt",
+              "authorName": "Jonni Madekivi",
+              "mergedAt": "2026-12-10T04:47:33Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
+              "labels": [
+                "bugfix",
+                "core",
+                "citizen"
+              ]
+            },
             {
               "number": 10367,
               "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
