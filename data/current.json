@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:10:24.208Z",
+  "generatedAt": "2026-12-10T10:14:19.358Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T10:09:44.247Z",
+            "checkedAt": "2026-12-10T10:13:44.140Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-              "shortSha": "2c96643",
-              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-              "date": "2026-12-07T12:54:06Z",
-              "author": "akheron"
+              "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+              "shortSha": "1b6c37d",
+              "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
+              "date": "2026-12-09T12:19:49Z",
+              "author": "ohinkinen"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-10T10:09:45.145Z",
+            "checkedAt": "2026-12-10T10:13:45.837Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10367,
               "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
@@ -70,6 +69,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": [
             {
               "number": 10360,
@@ -101,7 +101,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T10:09:47.788Z",
+            "checkedAt": "2026-12-10T10:13:48.119Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -126,7 +126,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-10T10:09:59.364Z",
+            "checkedAt": "2026-12-10T10:13:59.499Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
@@ -240,7 +240,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T10:10:14.432Z",
+            "checkedAt": "2026-12-10T10:14:14.744Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -259,7 +259,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-10T10:10:16.584Z",
+            "checkedAt": "2026-12-10T10:14:15.819Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -278,44 +278,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [
-            {
-              "number": 10360,
-              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
-              "author": "Wnt",
-              "authorName": "Jonni Madekivi",
-              "mergedAt": "2026-12-10T04:47:33Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
-              "labels": [
-                "bugfix",
-                "core",
-                "citizen"
-              ]
-            },
-            {
-              "number": 10367,
-              "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
-              "author": "ohinkinen",
-              "authorName": "Olli-Heikki Inkinen",
-              "mergedAt": "2026-12-09T12:19:50Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10367",
-              "labels": [
-                "enhancement",
-                "core",
-                "citizen",
-                "employee",
-                "employee-mobile"
-              ]
-            }
-          ],
+          "deployed": [],
           "inStaging": [],
           "pendingDeployment": []
         }
@@ -330,7 +293,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-10T10:10:19.070Z",
+            "checkedAt": "2026-12-10T10:14:17.228Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -349,7 +312,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-10T10:10:21.507Z",
+            "checkedAt": "2026-12-10T10:14:18.127Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -368,44 +331,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [
-            {
-              "number": 10360,
-              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
-              "author": "Wnt",
-              "authorName": "Jonni Madekivi",
-              "mergedAt": "2026-12-10T04:47:33Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
-              "labels": [
-                "bugfix",
-                "core",
-                "citizen"
-              ]
-            },
-            {
-              "number": 10367,
-              "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
-              "author": "ohinkinen",
-              "authorName": "Olli-Heikki Inkinen",
-              "mergedAt": "2026-12-09T12:19:50Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10367",
-              "labels": [
-                "enhancement",
-                "core",
-                "citizen",
-                "employee",
-                "employee-mobile"
-              ]
-            }
-          ],
+          "deployed": [],
           "inStaging": [],
           "pendingDeployment": []
         }
