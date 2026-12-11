@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:59:00.956Z",
+  "generatedAt": "2026-12-11T10:12:16.251Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-11T09:58:23.937Z",
+            "checkedAt": "2026-12-11T10:11:35.264Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
-              "shortSha": "1b6c37d",
-              "message": "Merge pull request #10367 from espoon-voltti/holiday-period-dropped-markings-warning",
-              "date": "2026-12-09T12:19:49Z",
-              "author": "ohinkinen"
+              "sha": "a01797b4dd41388cdb70affee9032df4a2136152",
+              "shortSha": "a01797b",
+              "message": "Merge pull request #10422 from espoon-voltti/espoo-staging-always-use-daycare-finance-decision-handler",
+              "date": "2026-12-10T13:03:16Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-11T09:58:24.825Z",
+            "checkedAt": "2026-12-11T10:11:37.133Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10422,
               "title": "`alwaysUseDaycareFinanceDecisionHandler` päälle Espoon stagingiin",
@@ -85,6 +84,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": [
             {
               "number": 10412,
@@ -169,7 +169,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-11T09:58:27.682Z",
+            "checkedAt": "2026-12-11T10:11:40.383Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -194,7 +194,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-11T09:58:38.872Z",
+            "checkedAt": "2026-12-11T10:11:50.950Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "abf5160e9cf3f43a8fee4c7350b1c1706afdd525",
@@ -378,15 +378,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-11T09:58:53.738Z",
+            "checkedAt": "2026-12-11T10:12:06.541Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "c3d6c14209a5ff1f43b3a55a5131f7736a23987b",
-              "shortSha": "c3d6c14",
-              "message": "Merge pull request #10360 from espoon-voltti/notification-back-navigation",
-              "date": "2026-12-10T04:47:32Z",
-              "author": "ohinkinen"
+              "sha": "49288e389beff4df66829e710d4dd71115cb1369",
+              "shortSha": "49288e3",
+              "message": "Merge pull request #10416 from espoon-voltti/dvv-address-and-comparison-fixes",
+              "date": "2026-12-11T05:28:37Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -397,7 +397,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-11T09:58:54.723Z",
+            "checkedAt": "2026-12-11T10:12:08.521Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -416,8 +416,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10416,
               "title": "MUTPA-perustietohaun katuosoitteen muoto ja vertailun tarkennukset",
@@ -436,6 +435,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": [
             {
               "number": 10412,
@@ -503,15 +503,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-11T09:58:57.593Z",
+            "checkedAt": "2026-12-11T10:12:11.617Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "c3d6c14209a5ff1f43b3a55a5131f7736a23987b",
-              "shortSha": "c3d6c14",
-              "message": "Merge pull request #10360 from espoon-voltti/notification-back-navigation",
-              "date": "2026-12-10T04:47:32Z",
-              "author": "ohinkinen"
+              "sha": "49288e389beff4df66829e710d4dd71115cb1369",
+              "shortSha": "49288e3",
+              "message": "Merge pull request #10416 from espoon-voltti/dvv-address-and-comparison-fixes",
+              "date": "2026-12-11T05:28:37Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -522,7 +522,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-11T09:58:58.491Z",
+            "checkedAt": "2026-12-11T10:12:13.277Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -541,8 +541,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10416,
               "title": "MUTPA-perustietohaun katuosoitteen muoto ja vertailun tarkennukset",
@@ -561,6 +560,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": [
             {
               "number": 10412,
