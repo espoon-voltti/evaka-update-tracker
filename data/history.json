@@ -1,6 +1,106 @@
 {
   "events": [
     {
+      "id": "2026-12-11T05:14:21.691Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-11T05:14:21.691Z",
+      "previousCommit": {
+        "sha": "200a2247f629b7969c8d1ea594fbbcbddeb6ee9e",
+        "shortSha": "200a224",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "abf5160e9cf3f43a8fee4c7350b1c1706afdd525",
+        "shortSha": "abf5160",
+        "message": "Merge pull request #2318 from Tampere/dependabot/submodules/evaka-a01797b",
+        "date": "2026-12-10T22:12:51Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2318,
+          "title": "Build(deps): Bump evaka from `1b6c37d` to `a01797b`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-10T22:12:52Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2318",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
+      "id": "2026-12-11T05:14:21.691Z_tampere-test_core",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-11T05:14:21.691Z",
+      "previousCommit": {
+        "sha": "1b6c37d623a1115c4dc02e089867e1f215e7dd69",
+        "shortSha": "1b6c37d",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "a01797b4dd41388cdb70affee9032df4a2136152",
+        "shortSha": "a01797b",
+        "message": "Merge pull request #10422 from espoon-voltti/espoo-staging-always-use-daycare-finance-decision-handler",
+        "date": "2026-12-10T13:03:16Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10422,
+          "title": "`alwaysUseDaycareFinanceDecisionHandler` päälle Espoon stagingiin",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-10T13:03:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10422",
+          "labels": [
+            "enhancement",
+            "espoo",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10360,
+          "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
+          "author": "Wnt",
+          "authorName": "Jonni Madekivi",
+          "mergedAt": "2026-12-10T04:47:33Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10360",
+          "labels": [
+            "bugfix",
+            "core",
+            "citizen"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-11T02:11:17.619Z_espoo-staging_core",
       "environmentId": "espoo-staging",
       "cityGroupId": "espoo",
