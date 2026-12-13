@@ -11,7 +11,7 @@ concurrency:
 jobs:
   ci:
     # Playwright 1.60 has no browser build for Ubuntu 26.04, which ubuntu-latest now is.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v6.1.0
