@@ -1,6 +1,1175 @@
 {
   "events": [
     {
+      "id": "2026-12-14T10:29:10.610Z_espoo-prod_core",
+      "environmentId": "espoo-prod",
+      "cityGroupId": "espoo",
+      "detectedAt": "2026-12-14T10:29:10.610Z",
+      "previousCommit": {
+        "sha": "a01797b4dd41388cdb70affee9032df4a2136152",
+        "shortSha": "a01797b",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "Update dependency helmet to v8.3.1 (#10446)",
+        "date": "2026-12-13T19:02:44Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10446,
+          "title": "Update dependency helmet to v8.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T19:02:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10446",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10445,
+          "title": "Update dependency tsrs to v7.1.0-rc.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:39:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10445",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10444,
+          "title": "Update dependency rollup to v4.70.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:38:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10444",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10443,
+          "title": "Update dependency vite to v8.4.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T10:44:49Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10443",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10442,
+          "title": "Update dependency org.apache.httpcomponents.client5:httpclient5 to v5.6.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T02:58:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10442",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10441,
+          "title": "Update dependency oxfmt to v0.82.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T12:35:56Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10441",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10434,
+          "title": "Update dependency concurrently to v10.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T10:19:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10434",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10431,
+          "title": "Update dependency uv to v0.13.13",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T05:36:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10431",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10426,
+          "title": "Update dependency com.github.mwiede:jsch to v2.28.9",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10426",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10429,
+          "title": "Update dependency org.apache.tomcat.embed:tomcat-embed-core to v11.0.30",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10429",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10428,
+          "title": "Update dependency org.apache.httpcomponents.core5:httpcore5 to v5.5.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10428",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10437,
+          "title": "Update dependency rollup to v4.70.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:04:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10437",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10430,
+          "title": "Update dependency prettier to v3.10.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:16Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10430",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10432,
+          "title": "Update dependency vite to v8.4.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10432",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10427,
+          "title": "Update dependency npm:pm2 to v7.1.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:02:20Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10427",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10425,
+          "title": "Update dependency chart.js to v4.6.3",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10425",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10424,
+          "title": "Update dependency @vitejs/plugin-react to v6.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:01Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10424",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10417,
+          "title": "Parannetaan Nekku-virheilmoituksia",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-11T10:34:32Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10417",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10419,
+          "title": "Työntekijän hakemusmuokkauksen jaettu toteutus tuotantoon - seutu",
+          "author": "ohinkinen",
+          "authorName": null,
+          "mergedAt": "2026-12-11T10:22:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10419",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10412,
+          "title": "Henkilökunta voi antaa viestin linkille oman näkyvän tekstin",
+          "author": "Wnt",
+          "authorName": "Jonni Madekivi",
+          "mergedAt": "2026-12-11T08:27:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10412",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile",
+            "preview"
+          ]
+        },
+        {
+          "number": 10421,
+          "title": "Rajataan vanha tietojen poistoajo pelkkään viestien poistoon",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-11T07:50:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10421",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10373,
+          "title": "Audit log parannuksia",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-11T07:45:59Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10373",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10416,
+          "title": "MUTPA-perustietohaun katuosoitteen muoto ja vertailun tarkennukset",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-11T05:28:38Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10416",
+          "labels": [
+            "bugfix",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-14T10:29:49.581Z_oulu-prod_core",
+      "environmentId": "oulu-prod",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-14T10:29:49.581Z",
+      "previousCommit": {
+        "sha": "49288e389beff4df66829e710d4dd71115cb1369",
+        "shortSha": "49288e3",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "Update dependency helmet to v8.3.1 (#10446)",
+        "date": "2026-12-13T19:02:44Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10446,
+          "title": "Update dependency helmet to v8.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T19:02:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10446",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10445,
+          "title": "Update dependency tsrs to v7.1.0-rc.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:39:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10445",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10444,
+          "title": "Update dependency rollup to v4.70.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:38:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10444",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10443,
+          "title": "Update dependency vite to v8.4.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T10:44:49Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10443",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10442,
+          "title": "Update dependency org.apache.httpcomponents.client5:httpclient5 to v5.6.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T02:58:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10442",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10441,
+          "title": "Update dependency oxfmt to v0.82.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T12:35:56Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10441",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10434,
+          "title": "Update dependency concurrently to v10.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T10:19:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10434",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10431,
+          "title": "Update dependency uv to v0.13.13",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T05:36:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10431",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10426,
+          "title": "Update dependency com.github.mwiede:jsch to v2.28.9",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10426",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10429,
+          "title": "Update dependency org.apache.tomcat.embed:tomcat-embed-core to v11.0.30",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10429",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10428,
+          "title": "Update dependency org.apache.httpcomponents.core5:httpcore5 to v5.5.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10428",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10437,
+          "title": "Update dependency rollup to v4.70.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:04:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10437",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10430,
+          "title": "Update dependency prettier to v3.10.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:16Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10430",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10432,
+          "title": "Update dependency vite to v8.4.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10432",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10427,
+          "title": "Update dependency npm:pm2 to v7.1.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:02:20Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10427",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10425,
+          "title": "Update dependency chart.js to v4.6.3",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10425",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10424,
+          "title": "Update dependency @vitejs/plugin-react to v6.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:01Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10424",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10417,
+          "title": "Parannetaan Nekku-virheilmoituksia",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-11T10:34:32Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10417",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10419,
+          "title": "Työntekijän hakemusmuokkauksen jaettu toteutus tuotantoon - seutu",
+          "author": "ohinkinen",
+          "authorName": null,
+          "mergedAt": "2026-12-11T10:22:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10419",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10412,
+          "title": "Henkilökunta voi antaa viestin linkille oman näkyvän tekstin",
+          "author": "Wnt",
+          "authorName": "Jonni Madekivi",
+          "mergedAt": "2026-12-11T08:27:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10412",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile",
+            "preview"
+          ]
+        },
+        {
+          "number": 10421,
+          "title": "Rajataan vanha tietojen poistoajo pelkkään viestien poistoon",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-11T07:50:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10421",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10373,
+          "title": "Audit log parannuksia",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-11T07:45:59Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10373",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-14T10:30:01.304Z_turku-prod_core",
+      "environmentId": "turku-prod",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-14T10:30:01.304Z",
+      "previousCommit": {
+        "sha": "49288e389beff4df66829e710d4dd71115cb1369",
+        "shortSha": "49288e3",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "Update dependency helmet to v8.3.1 (#10446)",
+        "date": "2026-12-13T19:02:44Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10446,
+          "title": "Update dependency helmet to v8.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T19:02:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10446",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10445,
+          "title": "Update dependency tsrs to v7.1.0-rc.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:39:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10445",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10444,
+          "title": "Update dependency rollup to v4.70.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T15:38:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10444",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10443,
+          "title": "Update dependency vite to v8.4.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T10:44:49Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10443",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10442,
+          "title": "Update dependency org.apache.httpcomponents.client5:httpclient5 to v5.6.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-13T02:58:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10442",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10441,
+          "title": "Update dependency oxfmt to v0.82.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T12:35:56Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10441",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10434,
+          "title": "Update dependency concurrently to v10.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T10:19:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10434",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10431,
+          "title": "Update dependency uv to v0.13.13",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T05:36:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10431",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10426,
+          "title": "Update dependency com.github.mwiede:jsch to v2.28.9",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10426",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10429,
+          "title": "Update dependency org.apache.tomcat.embed:tomcat-embed-core to v11.0.30",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10429",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10428,
+          "title": "Update dependency org.apache.httpcomponents.core5:httpcore5 to v5.5.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:06:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10428",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10437,
+          "title": "Update dependency rollup to v4.70.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:04:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10437",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10430,
+          "title": "Update dependency prettier to v3.10.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:16Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10430",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10432,
+          "title": "Update dependency vite to v8.4.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:03:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10432",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10427,
+          "title": "Update dependency npm:pm2 to v7.1.4",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:02:20Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10427",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10425,
+          "title": "Update dependency chart.js to v4.6.3",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10425",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10424,
+          "title": "Update dependency @vitejs/plugin-react to v6.3.1",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-12T04:01:01Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10424",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10417,
+          "title": "Parannetaan Nekku-virheilmoituksia",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-11T10:34:32Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10417",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10419,
+          "title": "Työntekijän hakemusmuokkauksen jaettu toteutus tuotantoon - seutu",
+          "author": "ohinkinen",
+          "authorName": null,
+          "mergedAt": "2026-12-11T10:22:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10419",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "employee"
+          ]
+        },
+        {
+          "number": 10412,
+          "title": "Henkilökunta voi antaa viestin linkille oman näkyvän tekstin",
+          "author": "Wnt",
+          "authorName": "Jonni Madekivi",
+          "mergedAt": "2026-12-11T08:27:18Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10412",
+          "labels": [
+            "enhancement",
+            "core",
+            "citizen",
+            "employee",
+            "employee-mobile",
+            "preview"
+          ]
+        },
+        {
+          "number": 10421,
+          "title": "Rajataan vanha tietojen poistoajo pelkkään viestien poistoon",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-11T07:50:17Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10421",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10373,
+          "title": "Audit log parannuksia",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-11T07:45:59Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10373",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-14T05:08:28.033Z_oulu-staging_core",
       "environmentId": "oulu-staging",
       "cityGroupId": "oulu",
