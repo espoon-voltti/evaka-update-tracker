@@ -1,6 +1,366 @@
 {
   "events": [
     {
+      "id": "2026-12-15T10:17:24.813Z_espoo-prod_core",
+      "environmentId": "espoo-prod",
+      "cityGroupId": "espoo",
+      "detectedAt": "2026-12-15T10:17:24.813Z",
+      "previousCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+        "shortSha": "12d2ebf",
+        "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+        "date": "2026-12-14T12:02:36Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10440,
+          "title": "Update dependency cryptography to v51",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T12:02:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10440",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10439,
+          "title": "Update Node.js to v26.15.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:57:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10439",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10438,
+          "title": "Update dependency tar to v8.1.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:47:24Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10438",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10436,
+          "title": "Update dependency org.checkerframework:checker-qual to v4.5.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:46:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10436",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10435,
+          "title": "Update dependency lefthook to v2.3.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:45:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10435",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10433,
+          "title": "Update dependency axios to v1.22.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:44:53Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10433",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-15T10:17:59.402Z_oulu-prod_core",
+      "environmentId": "oulu-prod",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-15T10:17:59.402Z",
+      "previousCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+        "shortSha": "12d2ebf",
+        "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+        "date": "2026-12-14T12:02:36Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10440,
+          "title": "Update dependency cryptography to v51",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T12:02:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10440",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10439,
+          "title": "Update Node.js to v26.15.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:57:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10439",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10438,
+          "title": "Update dependency tar to v8.1.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:47:24Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10438",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10436,
+          "title": "Update dependency org.checkerframework:checker-qual to v4.5.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:46:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10436",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10435,
+          "title": "Update dependency lefthook to v2.3.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:45:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10435",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10433,
+          "title": "Update dependency axios to v1.22.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:44:53Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10433",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-15T10:18:04.874Z_turku-prod_core",
+      "environmentId": "turku-prod",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-15T10:18:04.874Z",
+      "previousCommit": {
+        "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+        "shortSha": "9b47895",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+        "shortSha": "12d2ebf",
+        "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+        "date": "2026-12-14T12:02:36Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10440,
+          "title": "Update dependency cryptography to v51",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T12:02:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10440",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        },
+        {
+          "number": 10439,
+          "title": "Update Node.js to v26.15.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:57:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10439",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10438,
+          "title": "Update dependency tar to v8.1.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:47:24Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10438",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10436,
+          "title": "Update dependency org.checkerframework:checker-qual to v4.5.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:46:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10436",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10435,
+          "title": "Update dependency lefthook to v2.3.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:45:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10435",
+          "labels": [
+            "dependencies"
+          ]
+        },
+        {
+          "number": 10433,
+          "title": "Update dependency axios to v1.22.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-14T11:44:53Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10433",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-15T06:50:06.773Z_tampere-test_wrapper",
       "environmentId": "tampere-test",
       "cityGroupId": "tampere-region",
