@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:38:20.783Z",
+  "generatedAt": "2026-12-15T06:50:31.871Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-15T06:37:38.442Z",
+            "checkedAt": "2026-12-15T06:49:37.263Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-15T06:37:39.302Z",
+            "checkedAt": "2026-12-15T06:49:38.089Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -50,7 +50,24 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10420,
+              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-15T06:46:02Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            }
+          ]
         }
       }
     },
@@ -63,7 +80,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-15T06:37:41.989Z",
+            "checkedAt": "2026-12-15T06:49:41.328Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -88,25 +105,197 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-15T06:37:53.106Z",
+            "checkedAt": "2026-12-15T06:49:51.650Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
-              "shortSha": "d52b838",
-              "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
-              "date": "2026-12-13T22:12:01Z",
+              "sha": "db72ab34061877dda0403dce70d86a181a13d1b4",
+              "shortSha": "db72ab3",
+              "message": "Merge pull request #2320 from Tampere/dependabot/submodules/evaka-12d2ebf",
+              "date": "2026-12-14T22:12:53Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "9b478958cce491a860cf757f1353cc996b435d00",
-              "shortSha": "9b47895",
-              "message": "Update dependency helmet to v8.3.1 (#10446)",
-              "date": "2026-12-13T19:02:44Z",
-              "author": "renovate[bot]"
+              "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+              "shortSha": "12d2ebf",
+              "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+              "date": "2026-12-14T12:02:36Z",
+              "author": "terolaakso-reaktor"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-15T06:49:51.650Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "db72ab34061877dda0403dce70d86a181a13d1b4",
+                "shortSha": "db72ab3",
+                "message": "Merge pull request #2320 from Tampere/dependabot/submodules/evaka-12d2ebf",
+                "date": "2026-12-14T22:12:53Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+                "shortSha": "12d2ebf",
+                "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+                "date": "2026-12-14T12:02:36Z",
+                "author": "terolaakso-reaktor"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-15T06:49:52.750Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-15T06:49:53.893Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-15T06:49:55.011Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-15T06:49:56.324Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-15T06:49:57.412Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-15T06:49:58.520Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-15T06:49:59.694Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-15T06:50:00.838Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "d52b83898501ad5e9c3aac5d98e424c9c0f8297b",
+                "shortSha": "d52b838",
+                "message": "Merge pull request #2319 from Tampere/dependabot/submodules/evaka-9b47895",
+                "date": "2026-12-13T22:12:01Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "9b478958cce491a860cf757f1353cc996b435d00",
+                "shortSha": "9b47895",
+                "message": "Update dependency helmet to v8.3.1 (#10446)",
+                "date": "2026-12-13T19:02:44Z",
+                "author": "renovate[bot]"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
@@ -275,7 +464,24 @@
               ]
             }
           ],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10420,
+              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-15T06:46:02Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            }
+          ]
         }
       }
     },
@@ -288,7 +494,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-15T06:38:13.404Z",
+            "checkedAt": "2026-12-15T06:50:17.880Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -307,15 +513,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-15T06:38:14.667Z",
+            "checkedAt": "2026-12-15T06:50:18.681Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "9b478958cce491a860cf757f1353cc996b435d00",
-              "shortSha": "9b47895",
-              "message": "Update dependency helmet to v8.3.1 (#10446)",
-              "date": "2026-12-13T19:02:44Z",
-              "author": "renovate[bot]"
+              "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+              "shortSha": "12d2ebf",
+              "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+              "date": "2026-12-14T12:02:36Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -328,7 +534,24 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10420,
+              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-15T06:46:02Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            }
+          ]
         }
       }
     },
@@ -341,7 +564,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-15T06:38:17.318Z",
+            "checkedAt": "2026-12-15T06:50:24.819Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -360,15 +583,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-15T06:38:18.151Z",
+            "checkedAt": "2026-12-15T06:50:25.754Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "9b478958cce491a860cf757f1353cc996b435d00",
-              "shortSha": "9b47895",
-              "message": "Update dependency helmet to v8.3.1 (#10446)",
-              "date": "2026-12-13T19:02:44Z",
-              "author": "renovate[bot]"
+              "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+              "shortSha": "12d2ebf",
+              "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
+              "date": "2026-12-14T12:02:36Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -381,7 +604,24 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 10420,
+              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-15T06:46:02Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            }
+          ]
         }
       }
     }
