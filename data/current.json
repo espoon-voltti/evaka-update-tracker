@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:13:50.356Z",
+  "generatedAt": "2026-12-15T12:19:32.017Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-15T12:12:50.943Z",
+            "checkedAt": "2026-12-15T12:18:49.028Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-15T12:12:52.008Z",
+            "checkedAt": "2026-12-15T12:18:49.902Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -113,7 +113,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-15T12:12:54.347Z",
+            "checkedAt": "2026-12-15T12:18:51.611Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
@@ -138,7 +138,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-15T12:13:08.283Z",
+            "checkedAt": "2026-12-15T12:19:01.712Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "db72ab34061877dda0403dce70d86a181a13d1b4",
@@ -388,7 +388,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-15T12:13:37.665Z",
+            "checkedAt": "2026-12-15T12:19:23.614Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -407,7 +407,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-15T12:13:38.784Z",
+            "checkedAt": "2026-12-15T12:19:24.540Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -491,7 +491,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-15T12:13:46.731Z",
+            "checkedAt": "2026-12-15T12:19:26.530Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -510,15 +510,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-15T12:13:47.882Z",
+            "checkedAt": "2026-12-15T12:19:27.312Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
-              "shortSha": "12d2ebf",
-              "message": "Merge pull request #10440 from espoon-voltti/renovate/cryptography-51.x",
-              "date": "2026-12-14T12:02:36Z",
-              "author": "terolaakso-reaktor"
+              "sha": "b5adb76f3bb04a70548903f2056c30ca8b58d502",
+              "shortSha": "b5adb76",
+              "message": "Merge pull request #10413 from espoon-voltti/evaka-users-of-deleted-persons",
+              "date": "2026-12-15T11:29:58Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -530,8 +530,7 @@
         "core": {
           "repository": "espoon-voltti/evaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 10413,
               "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
@@ -581,7 +580,8 @@
                 "core"
               ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     }
