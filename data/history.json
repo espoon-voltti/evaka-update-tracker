@@ -1,6 +1,80 @@
 {
   "events": [
     {
+      "id": "2026-12-15T12:13:43.133Z_oulu-staging_core",
+      "environmentId": "oulu-staging",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-15T12:13:43.133Z",
+      "previousCommit": {
+        "sha": "12d2ebffab150648f9e3018fe947cc370b7257a2",
+        "shortSha": "12d2ebf",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "b5adb76f3bb04a70548903f2056c30ca8b58d502",
+        "shortSha": "b5adb76",
+        "message": "Merge pull request #10413 from espoon-voltti/evaka-users-of-deleted-persons",
+        "date": "2026-12-15T11:29:58Z",
+        "author": "Joosakur"
+      },
+      "includedPRs": [
+        {
+          "number": 10413,
+          "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-15T11:29:58Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10413",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10448,
+          "title": "Ajetaan schema dumpin migraatiot offline",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-15T07:15:36Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10448",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10420,
+          "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-15T06:46:02Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10420",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-15T10:17:24.813Z_espoo-prod_core",
       "environmentId": "espoo-prod",
       "cityGroupId": "espoo",
