@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:14:11.379Z",
+  "generatedAt": "2026-12-16T11:21:16.457Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-16T11:13:30.973Z",
+            "checkedAt": "2026-12-16T11:20:23.778Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-16T11:13:32.739Z",
+            "checkedAt": "2026-12-16T11:20:24.758Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,57 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [
-            {
-              "number": 10413,
-              "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-15T11:29:58Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10413",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10448,
-              "title": "Ajetaan schema dumpin migraatiot offline",
-              "author": "terolaakso-reaktor",
-              "authorName": "Tero Laakso",
-              "mergedAt": "2026-12-15T07:15:36Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10448",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            },
-            {
-              "number": 10420,
-              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-15T06:46:02Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ],
+          "deployed": [],
           "inStaging": [],
           "pendingDeployment": [
             {
@@ -131,21 +81,21 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-16T11:13:34.906Z",
+            "checkedAt": "2026-12-16T11:20:26.325Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "5daad73bff4a9dd0ee86cc4a1fd434776c9e51fa",
-              "shortSha": "5daad73",
-              "message": "Merge pull request #2315 from Tampere/dvv-vtj-compare-off",
-              "date": "2026-12-08T11:00:10Z",
-              "author": "akheron"
+              "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
+              "shortSha": "f1e7905",
+              "message": "Merge pull request #2321 from Tampere/dependabot/submodules/evaka-b5adb76",
+              "date": "2026-12-15T22:12:48Z",
+              "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "2c9664323d7685d706ab5900204da1aa270e6731",
-              "shortSha": "2c96643",
-              "message": "Merge pull request #10410 from espoon-voltti/oxlint-tsrs",
-              "date": "2026-12-07T12:54:06Z",
-              "author": "akheron"
+              "sha": "b5adb76f3bb04a70548903f2056c30ca8b58d502",
+              "shortSha": "b5adb76",
+              "message": "Merge pull request #10413 from espoon-voltti/evaka-users-of-deleted-persons",
+              "date": "2026-12-15T11:29:58Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -156,7 +106,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-16T11:13:43.631Z",
+            "checkedAt": "2026-12-16T11:20:48.720Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
@@ -180,8 +130,7 @@
       "prTracks": {
         "wrapper": {
           "repository": "Tampere/trevaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 2316,
               "title": "Use the municipality's own state bucket in tf.sh",
@@ -196,12 +145,12 @@
               "labels": []
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         },
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10413,
               "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
@@ -267,131 +216,9 @@
                 "seutu",
                 "employee"
               ]
-            },
-            {
-              "number": 10412,
-              "title": "Henkilökunta voi antaa viestin linkille oman näkyvän tekstin",
-              "author": "Wnt",
-              "authorName": "Jonni Madekivi",
-              "mergedAt": "2026-12-11T08:27:18Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10412",
-              "labels": [
-                "enhancement",
-                "core",
-                "citizen",
-                "employee",
-                "employee-mobile",
-                "preview"
-              ]
-            },
-            {
-              "number": 10421,
-              "title": "Rajataan vanha tietojen poistoajo pelkkään viestien poistoon",
-              "author": "terolaakso-reaktor",
-              "authorName": "Tero Laakso",
-              "mergedAt": "2026-12-11T07:50:17Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10421",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            },
-            {
-              "number": 10373,
-              "title": "Audit log parannuksia",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-11T07:45:59Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10373",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10416,
-              "title": "MUTPA-perustietohaun katuosoitteen muoto ja vertailun tarkennukset",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-11T05:28:38Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10416",
-              "labels": [
-                "bugfix",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10360,
-              "title": "Korjataan kuntalaisen Palaa-painike vahvan tunnistautumisen jälkeen avatuilla sivuilla",
-              "author": "Wnt",
-              "authorName": "Jonni Madekivi",
-              "mergedAt": "2026-12-10T04:47:33Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10360",
-              "labels": [
-                "bugfix",
-                "core",
-                "citizen"
-              ]
-            },
-            {
-              "number": 10367,
-              "title": "Kerrotaan käyttäjälle, kun merkintöjä ei tallenneta loma-ajalle, jonka ilmoittautuminen ei ole vielä auennut",
-              "author": "ohinkinen",
-              "authorName": "Olli-Heikki Inkinen",
-              "mergedAt": "2026-12-09T12:19:50Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10367",
-              "labels": [
-                "enhancement",
-                "core",
-                "citizen",
-                "employee",
-                "employee-mobile"
-              ]
-            },
-            {
-              "number": 10415,
-              "title": "Korjataan huoltajan postinumero Ylöjärven esiopetuksen tiedonsiirto-queryssä",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-09T11:57:52Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10415",
-              "labels": [
-                "bugfix",
-                "seutu",
-                "not-visible"
-              ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -405,7 +232,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-16T11:14:03.439Z",
+            "checkedAt": "2026-12-16T11:21:10.951Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -424,7 +251,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-16T11:14:05.276Z",
+            "checkedAt": "2026-12-16T11:21:12.021Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -443,57 +270,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [
-            {
-              "number": 10413,
-              "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-15T11:29:58Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10413",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10448,
-              "title": "Ajetaan schema dumpin migraatiot offline",
-              "author": "terolaakso-reaktor",
-              "authorName": "Tero Laakso",
-              "mergedAt": "2026-12-15T07:15:36Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10448",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            },
-            {
-              "number": 10420,
-              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-15T06:46:02Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ],
+          "deployed": [],
           "inStaging": [],
           "pendingDeployment": []
         }
@@ -508,7 +285,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-16T11:14:07.422Z",
+            "checkedAt": "2026-12-16T11:21:14.159Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -527,7 +304,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-16T11:14:09.253Z",
+            "checkedAt": "2026-12-16T11:21:15.101Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -546,57 +323,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [
-            {
-              "number": 10413,
-              "title": "Siivotaan poistuneet kuntalaiset evaka_user taulusta",
-              "author": "Joosakur",
-              "authorName": "Joosa Kurvinen",
-              "mergedAt": "2026-12-15T11:29:58Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10413",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10448,
-              "title": "Ajetaan schema dumpin migraatiot offline",
-              "author": "terolaakso-reaktor",
-              "authorName": "Tero Laakso",
-              "mergedAt": "2026-12-15T07:15:36Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10448",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            },
-            {
-              "number": 10420,
-              "title": "Refaktoroidaan DVV:n rajapintojen nimeämistä koodissa",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-15T06:46:02Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10420",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ],
+          "deployed": [],
           "inStaging": [],
           "pendingDeployment": []
         }
