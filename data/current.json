@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:33:12.955Z",
+  "generatedAt": "2026-12-17T11:40:31.340Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-17T11:32:41.863Z",
+            "checkedAt": "2026-12-17T11:39:55.627Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-17T11:32:42.585Z",
+            "checkedAt": "2026-12-17T11:39:56.456Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -114,7 +114,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-17T11:32:44.574Z",
+            "checkedAt": "2026-12-17T11:39:58.646Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
@@ -139,7 +139,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-17T11:32:54.705Z",
+            "checkedAt": "2026-12-17T11:40:10.242Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
@@ -165,7 +165,21 @@
           "repository": "Tampere/trevaka",
           "deployed": [],
           "inStaging": [],
-          "pendingDeployment": []
+          "pendingDeployment": [
+            {
+              "number": 2324,
+              "title": "Use the MUTPA names of the VTJ-muutosrajapinta settings",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-17T11:37:15Z",
+              "repository": "Tampere/trevaka",
+              "repoType": "wrapper",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/Tampere/trevaka/pull/2324",
+              "labels": []
+            }
+          ]
         },
         "core": {
           "repository": "espoon-voltti/evaka",
@@ -252,7 +266,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-17T11:33:07.303Z",
+            "checkedAt": "2026-12-17T11:40:25.126Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -271,7 +285,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-17T11:33:08.134Z",
+            "checkedAt": "2026-12-17T11:40:26.015Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -356,7 +370,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-17T11:33:10.198Z",
+            "checkedAt": "2026-12-17T11:40:28.393Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -375,7 +389,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-17T11:33:10.947Z",
+            "checkedAt": "2026-12-17T11:40:29.162Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
