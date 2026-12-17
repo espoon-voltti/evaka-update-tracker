@@ -1,6 +1,115 @@
 {
   "events": [
     {
+      "id": "2026-12-17T20:01:52.048Z_turku-staging_core",
+      "environmentId": "turku-staging",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-17T20:01:52.048Z",
+      "previousCommit": {
+        "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+        "shortSha": "4e73c6c",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+        "shortSha": "2e49111",
+        "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+        "date": "2026-12-17T19:23:52Z",
+        "author": "Joosakur"
+      },
+      "includedPRs": [
+        {
+          "number": 10450,
+          "title": "Kunta-agnostiset oletustekstit",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-17T19:23:53Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10450",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10453,
+          "title": "Korjataan tuen tietojen kaksois-submit",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-17T10:52:51Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10453",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10456,
+          "title": "Ei logiteta uudelleenyritykseen johtavia sähköpostinlähetysvirheitä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-17T10:52:38Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10456",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10455,
+          "title": "Vanhentuneiden tietojen poiston ajon voi asettaa poistamaan tiedot oikeasti",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-17T10:38:42Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10455",
+          "labels": [
+            "enhancement",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10418,
+          "title": "Esiopetuspäätöspohjien päivitykset Nokialle, Hämeenkyrölle, Kangasalalle ja Ylöjärvelle",
+          "author": "ohinkinen",
+          "authorName": null,
+          "mergedAt": "2026-12-17T09:55:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10418",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "citizen"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-17T19:53:51.782Z_oulu-staging_core",
       "environmentId": "oulu-staging",
       "cityGroupId": "oulu",
