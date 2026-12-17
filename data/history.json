@@ -1,6 +1,89 @@
 {
   "events": [
     {
+      "id": "2026-12-17T05:58:35.858Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-17T05:58:35.858Z",
+      "previousCommit": {
+        "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
+        "shortSha": "f1e7905",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+        "shortSha": "37662ca",
+        "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+        "date": "2026-12-16T22:11:31Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2323,
+          "title": "Build(deps): Bump evaka from `b5adb76` to `4e73c6c`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-16T22:11:32Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2323",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
+      "id": "2026-12-17T05:58:35.858Z_tampere-test_core",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-17T05:58:35.858Z",
+      "previousCommit": {
+        "sha": "b5adb76f3bb04a70548903f2056c30ca8b58d502",
+        "shortSha": "b5adb76",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+        "shortSha": "4e73c6c",
+        "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+        "date": "2026-12-16T07:59:14Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10454,
+          "title": "Poistetaan Talouskoordinaattori-titteli Espoon arvopäätöksiltä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-16T07:59:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10454",
+          "labels": [
+            "enhancement",
+            "espoo",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-17T02:10:18.417Z_espoo-staging_core",
       "environmentId": "espoo-staging",
       "cityGroupId": "espoo",
