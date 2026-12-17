@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:47:02.871Z",
+  "generatedAt": "2026-12-17T19:53:57.160Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-17T19:46:33.107Z",
+            "checkedAt": "2026-12-17T19:53:16.012Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-17T19:46:33.806Z",
+            "checkedAt": "2026-12-17T19:53:16.884Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -131,7 +131,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-17T19:46:36.046Z",
+            "checkedAt": "2026-12-17T19:53:19.651Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
@@ -156,7 +156,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-17T19:46:45.075Z",
+            "checkedAt": "2026-12-17T19:53:31.261Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
@@ -300,7 +300,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-17T19:46:57.385Z",
+            "checkedAt": "2026-12-17T19:53:46.530Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -319,15 +319,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-17T19:46:58.043Z",
+            "checkedAt": "2026-12-17T19:53:47.557Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
-              "shortSha": "4e73c6c",
-              "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
-              "date": "2026-12-16T07:59:14Z",
-              "author": "akheron"
+              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+              "shortSha": "2e49111",
+              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+              "date": "2026-12-17T19:23:52Z",
+              "author": "Joosakur"
             }
           },
           "versionMismatch": false,
@@ -339,8 +339,7 @@
         "core": {
           "repository": "espoon-voltti/evaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -408,7 +407,8 @@
                 "not-visible"
               ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -421,7 +421,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-17T19:47:00.142Z",
+            "checkedAt": "2026-12-17T19:53:53.726Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -440,7 +440,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-17T19:47:00.777Z",
+            "checkedAt": "2026-12-17T19:53:54.506Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
