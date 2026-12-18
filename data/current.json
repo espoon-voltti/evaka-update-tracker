@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:19:33.152Z",
+  "generatedAt": "2026-12-18T07:30:08.707Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-18T07:18:54.556Z",
+            "checkedAt": "2026-12-18T07:29:28.137Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,15 +29,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-18T07:18:55.489Z",
+            "checkedAt": "2026-12-18T07:29:28.821Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
-              "shortSha": "2e49111",
-              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
-              "date": "2026-12-17T19:23:52Z",
-              "author": "Joosakur"
+              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+              "shortSha": "0531e4b",
+              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+              "date": "2026-12-18T07:10:11Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -50,6 +50,23 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10462,
+              "title": "Update Node.js to v26.15.1",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T07:10:12Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
+              "labels": [
+                "dependencies",
+                "apigw",
+                "frontend"
+              ]
+            },
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -118,25 +135,7 @@
               ]
             }
           ],
-          "pendingDeployment": [
-            {
-              "number": 10462,
-              "title": "Update Node.js to v26.15.1",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T07:10:12Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
-              "labels": [
-                "dependencies",
-                "apigw",
-                "frontend"
-              ]
-            }
-          ]
+          "pendingDeployment": []
         }
       }
     },
@@ -149,7 +148,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-18T07:18:58.331Z",
+            "checkedAt": "2026-12-18T07:29:33.465Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
@@ -174,25 +173,197 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-18T07:19:09.834Z",
+            "checkedAt": "2026-12-18T07:29:42.512Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
-              "shortSha": "287948e",
-              "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
-              "date": "2026-12-17T22:11:35Z",
-              "author": "github-actions[bot]"
+              "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+              "shortSha": "110a27e",
+              "message": "Update evaka submodule",
+              "date": "2026-12-18T07:11:22Z",
+              "author": "akheron"
             },
             "coreCommit": {
-              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
-              "shortSha": "2e49111",
-              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
-              "date": "2026-12-17T19:23:52Z",
-              "author": "Joosakur"
+              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+              "shortSha": "0531e4b",
+              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+              "date": "2026-12-18T07:10:11Z",
+              "author": "akheron"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-18T07:29:42.512Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-18T07:29:43.448Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-18T07:29:44.487Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-18T07:29:45.445Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-18T07:29:46.427Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-18T07:29:47.617Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-18T07:29:48.557Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-18T07:29:49.617Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-18T07:29:50.646Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
@@ -220,6 +391,23 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10462,
+              "title": "Update Node.js to v26.15.1",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T07:10:12Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
+              "labels": [
+                "dependencies",
+                "apigw",
+                "frontend"
+              ]
+            },
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -305,25 +493,7 @@
               ]
             }
           ],
-          "pendingDeployment": [
-            {
-              "number": 10462,
-              "title": "Update Node.js to v26.15.1",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T07:10:12Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
-              "labels": [
-                "dependencies",
-                "apigw",
-                "frontend"
-              ]
-            }
-          ]
+          "pendingDeployment": []
         }
       }
     },
@@ -336,7 +506,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-18T07:19:24.986Z",
+            "checkedAt": "2026-12-18T07:29:57.751Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -355,15 +525,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-18T07:19:26.095Z",
+            "checkedAt": "2026-12-18T07:29:58.495Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
-              "shortSha": "2e49111",
-              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
-              "date": "2026-12-17T19:23:52Z",
-              "author": "Joosakur"
+              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+              "shortSha": "0531e4b",
+              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+              "date": "2026-12-18T07:10:11Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -376,6 +546,23 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10462,
+              "title": "Update Node.js to v26.15.1",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T07:10:12Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
+              "labels": [
+                "dependencies",
+                "apigw",
+                "frontend"
+              ]
+            },
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -444,25 +631,7 @@
               ]
             }
           ],
-          "pendingDeployment": [
-            {
-              "number": 10462,
-              "title": "Update Node.js to v26.15.1",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T07:10:12Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
-              "labels": [
-                "dependencies",
-                "apigw",
-                "frontend"
-              ]
-            }
-          ]
+          "pendingDeployment": []
         }
       }
     },
@@ -475,7 +644,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-18T07:19:29.042Z",
+            "checkedAt": "2026-12-18T07:30:03.070Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -494,15 +663,15 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-18T07:19:30.163Z",
+            "checkedAt": "2026-12-18T07:30:03.938Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
-              "shortSha": "2e49111",
-              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
-              "date": "2026-12-17T19:23:52Z",
-              "author": "Joosakur"
+              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+              "shortSha": "0531e4b",
+              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+              "date": "2026-12-18T07:10:11Z",
+              "author": "akheron"
             }
           },
           "versionMismatch": false,
@@ -515,6 +684,23 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10462,
+              "title": "Update Node.js to v26.15.1",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T07:10:12Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
+              "labels": [
+                "dependencies",
+                "apigw",
+                "frontend"
+              ]
+            },
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -583,25 +769,7 @@
               ]
             }
           ],
-          "pendingDeployment": [
-            {
-              "number": 10462,
-              "title": "Update Node.js to v26.15.1",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T07:10:12Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10462",
-              "labels": [
-                "dependencies",
-                "apigw",
-                "frontend"
-              ]
-            }
-          ]
+          "pendingDeployment": []
         }
       }
     }
