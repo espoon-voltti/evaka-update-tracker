@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:22:51.106Z",
+  "generatedAt": "2026-12-18T05:30:12.402Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-18T05:22:21.269Z",
+            "checkedAt": "2026-12-18T05:29:37.819Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-18T05:22:21.950Z",
+            "checkedAt": "2026-12-18T05:29:38.512Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -131,7 +131,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-18T05:22:24.293Z",
+            "checkedAt": "2026-12-18T05:29:40.875Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
@@ -156,33 +156,204 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-18T05:22:32.786Z",
+            "checkedAt": "2026-12-18T05:29:49.430Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
-              "shortSha": "37662ca",
-              "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
-              "date": "2026-12-16T22:11:31Z",
+              "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+              "shortSha": "287948e",
+              "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+              "date": "2026-12-17T22:11:35Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
-              "shortSha": "4e73c6c",
-              "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
-              "date": "2026-12-16T07:59:14Z",
-              "author": "akheron"
+              "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+              "shortSha": "2e49111",
+              "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+              "date": "2026-12-17T19:23:52Z",
+              "author": "Joosakur"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-18T05:29:49.430Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "287948e176ab4ec63ef876aa0cd4966e482f9a99",
+                "shortSha": "287948e",
+                "message": "Merge pull request #2325 from Tampere/dependabot/submodules/evaka-2e49111",
+                "date": "2026-12-17T22:11:35Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "2e4911182f50c12a6014f719bcb540d222ab928f",
+                "shortSha": "2e49111",
+                "message": "Merge pull request #10450 from espoon-voltti/municipality-agnostic-default-texts",
+                "date": "2026-12-17T19:23:52Z",
+                "author": "Joosakur"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-18T05:29:50.584Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-18T05:29:51.681Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-18T05:29:52.660Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-18T05:29:53.535Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-18T05:29:54.537Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-18T05:29:55.685Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-18T05:29:56.856Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-18T05:29:57.705Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "37662ca7e297e93d23b45bd33fcb1d1a8be21e0a",
+                "shortSha": "37662ca",
+                "message": "Merge pull request #2323 from Tampere/dependabot/submodules/evaka-4e73c6c",
+                "date": "2026-12-16T22:11:31Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "4e73c6c554c80123c0e34c7f51bbde64fac07112",
+                "shortSha": "4e73c6c",
+                "message": "Merge pull request #10454 from espoon-voltti/espoo-voucher-remove-title",
+                "date": "2026-12-16T07:59:14Z",
+                "author": "akheron"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
         "wrapper": {
           "repository": "Tampere/trevaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 2324,
               "title": "Use the MUTPA names of the VTJ-muutosrajapinta settings",
@@ -196,13 +367,13 @@
               "url": "https://github.com/Tampere/trevaka/pull/2324",
               "labels": []
             }
-          ]
+          ],
+          "pendingDeployment": []
         },
         "core": {
           "repository": "espoon-voltti/evaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 10450,
               "title": "Kunta-agnostiset oletustekstit",
@@ -287,7 +458,8 @@
                 "citizen"
               ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -300,7 +472,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-18T05:22:44.296Z",
+            "checkedAt": "2026-12-18T05:30:06.141Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -319,7 +491,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-18T05:22:45.135Z",
+            "checkedAt": "2026-12-18T05:30:06.937Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -421,7 +593,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-18T05:22:47.422Z",
+            "checkedAt": "2026-12-18T05:30:09.348Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -440,7 +612,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-18T05:22:48.231Z",
+            "checkedAt": "2026-12-18T05:30:09.943Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
