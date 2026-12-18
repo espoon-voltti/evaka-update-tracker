@@ -1,6 +1,217 @@
 {
   "events": [
     {
+      "id": "2026-12-18T10:23:49.296Z_tampere-prod_wrapper",
+      "environmentId": "tampere-prod",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-18T10:23:49.296Z",
+      "previousCommit": {
+        "sha": "f1e79053adf9f36e443ff87dca00126bc2b09b10",
+        "shortSha": "f1e7905",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+        "shortSha": "110a27e",
+        "message": "Update evaka submodule",
+        "date": "2026-12-18T07:11:22Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 2325,
+          "title": "Build(deps): Bump evaka from `4e73c6c` to `2e49111`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-17T22:11:36Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2325",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        },
+        {
+          "number": 2324,
+          "title": "Use the MUTPA names of the VTJ-muutosrajapinta settings",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-17T11:37:15Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/Tampere/trevaka/pull/2324",
+          "labels": []
+        },
+        {
+          "number": 2323,
+          "title": "Build(deps): Bump evaka from `b5adb76` to `4e73c6c`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-16T22:11:32Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2323",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-18T10:23:49.296Z_tampere-prod_core",
+      "environmentId": "tampere-prod",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-18T10:23:49.296Z",
+      "previousCommit": {
+        "sha": "b5adb76f3bb04a70548903f2056c30ca8b58d502",
+        "shortSha": "b5adb76",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+        "shortSha": "0531e4b",
+        "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+        "date": "2026-12-18T07:10:11Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10462,
+          "title": "Update Node.js to v26.15.1",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-18T07:10:12Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10462",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10450,
+          "title": "Kunta-agnostiset oletustekstit",
+          "author": "Joosakur",
+          "authorName": "Joosa Kurvinen",
+          "mergedAt": "2026-12-17T19:23:53Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10450",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10453,
+          "title": "Korjataan tuen tietojen kaksois-submit",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-17T10:52:51Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10453",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee"
+          ]
+        },
+        {
+          "number": 10456,
+          "title": "Ei logiteta uudelleenyritykseen johtavia sähköpostinlähetysvirheitä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-17T10:52:38Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10456",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10455,
+          "title": "Vanhentuneiden tietojen poiston ajon voi asettaa poistamaan tiedot oikeasti",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-17T10:38:42Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10455",
+          "labels": [
+            "enhancement",
+            "core",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10418,
+          "title": "Esiopetuspäätöspohjien päivitykset Nokialle, Hämeenkyrölle, Kangasalalle ja Ylöjärvelle",
+          "author": "ohinkinen",
+          "authorName": "Olli-Heikki Inkinen",
+          "mergedAt": "2026-12-17T09:55:05Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10418",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "citizen"
+          ]
+        },
+        {
+          "number": 10454,
+          "title": "Poistetaan Talouskoordinaattori-titteli Espoon arvopäätöksiltä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-16T07:59:14Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10454",
+          "labels": [
+            "enhancement",
+            "espoo",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-18T10:20:13.038Z_oulu-prod_core",
       "environmentId": "oulu-prod",
       "cityGroupId": "oulu",
