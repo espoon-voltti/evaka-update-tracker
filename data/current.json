@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:21:40.780Z",
+  "generatedAt": "2026-12-21T10:28:25.899Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-21T10:20:26.186Z",
+            "checkedAt": "2026-12-21T10:26:30.905Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
-              "shortSha": "0531e4b",
-              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
-              "date": "2026-12-18T07:10:11Z",
-              "author": "akheron"
+              "sha": "1a258047abe95133f6950d366f7760334c1170a1",
+              "shortSha": "1a25804",
+              "message": "Update dependency vite to v8.4.4 (#10513)",
+              "date": "2026-12-20T14:16:01Z",
+              "author": "renovate[bot]"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-21T10:20:26.963Z",
+            "checkedAt": "2026-12-21T10:26:42.273Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10464,
               "title": "Poistetaan `nodemon` dummy-idp:stä",
@@ -67,6 +66,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -80,7 +80,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-21T10:20:39.477Z",
+            "checkedAt": "2026-12-21T10:26:56.254Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -105,7 +105,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-21T10:20:50.846Z",
+            "checkedAt": "2026-12-21T10:27:07.871Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "90422450ec3fc64592e218be6c64e0a1a12913c1",
@@ -181,15 +181,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-21T10:21:14.621Z",
+            "checkedAt": "2026-12-21T10:27:34.402Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
-              "shortSha": "0531e4b",
-              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
-              "date": "2026-12-18T07:10:11Z",
-              "author": "akheron"
+              "sha": "1a258047abe95133f6950d366f7760334c1170a1",
+              "shortSha": "1a25804",
+              "message": "Update dependency vite to v8.4.4 (#10513)",
+              "date": "2026-12-20T14:16:01Z",
+              "author": "renovate[bot]"
             }
           },
           "versionMismatch": false,
@@ -200,7 +200,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-21T10:21:15.797Z",
+            "checkedAt": "2026-12-21T10:27:45.302Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -219,8 +219,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10464,
               "title": "Poistetaan `nodemon` dummy-idp:stä",
@@ -238,6 +237,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -251,14 +251,14 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-21T10:21:28.006Z",
+            "checkedAt": "2026-12-21T10:27:59.288Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
-              "shortSha": "0531e4b",
-              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
-              "date": "2026-12-18T07:10:11Z",
+              "sha": "b81607b34758534dee8ae1440a4d01f343f683d3",
+              "shortSha": "b81607b",
+              "message": "Merge pull request #10514 from espoon-voltti/turku-preschool-decision-appeal",
+              "date": "2026-12-21T06:08:13Z",
               "author": "akheron"
             }
           },
@@ -270,7 +270,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-21T10:21:28.906Z",
+            "checkedAt": "2026-12-21T10:28:10.993Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -289,8 +289,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10514,
               "title": "Poistetaan kovakoodattu muutoksenhakuohje Turun eskari- ja valmopäätöksiltä",
@@ -342,6 +341,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
