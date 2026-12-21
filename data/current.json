@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:37:47.865Z",
+  "generatedAt": "2026-12-21T05:45:14.406Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-21T05:36:53.589Z",
+            "checkedAt": "2026-12-21T05:43:57.596Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-21T05:36:54.347Z",
+            "checkedAt": "2026-12-21T05:43:58.452Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -80,7 +80,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-21T05:37:03.420Z",
+            "checkedAt": "2026-12-21T05:44:08.388Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -105,33 +105,204 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-21T05:37:11.755Z",
+            "checkedAt": "2026-12-21T05:44:19.170Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
-              "shortSha": "110a27e",
-              "message": "Update evaka submodule",
-              "date": "2026-12-18T07:11:22Z",
-              "author": "akheron"
+              "sha": "90422450ec3fc64592e218be6c64e0a1a12913c1",
+              "shortSha": "9042245",
+              "message": "Merge pull request #2327 from Tampere/dependabot/submodules/evaka-1a25804",
+              "date": "2026-12-20T22:12:12Z",
+              "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
-              "shortSha": "0531e4b",
-              "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
-              "date": "2026-12-18T07:10:11Z",
-              "author": "akheron"
+              "sha": "1a258047abe95133f6950d366f7760334c1170a1",
+              "shortSha": "1a25804",
+              "message": "Update dependency vite to v8.4.4 (#10513)",
+              "date": "2026-12-20T14:16:01Z",
+              "author": "renovate[bot]"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-21T05:44:19.170Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "90422450ec3fc64592e218be6c64e0a1a12913c1",
+                "shortSha": "9042245",
+                "message": "Merge pull request #2327 from Tampere/dependabot/submodules/evaka-1a25804",
+                "date": "2026-12-20T22:12:12Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "1a258047abe95133f6950d366f7760334c1170a1",
+                "shortSha": "1a25804",
+                "message": "Update dependency vite to v8.4.4 (#10513)",
+                "date": "2026-12-20T14:16:01Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-21T05:44:20.518Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-21T05:44:21.695Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-21T05:44:22.941Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-21T05:44:24.116Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-21T05:44:25.237Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-21T05:44:26.447Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-21T05:44:27.756Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-21T05:44:29.076Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
+                "shortSha": "110a27e",
+                "message": "Update evaka submodule",
+                "date": "2026-12-18T07:11:22Z",
+                "author": "akheron"
+              },
+              "coreCommit": {
+                "sha": "0531e4b1ebeded8a31d3f89e6506129ce9c695e8",
+                "shortSha": "0531e4b",
+                "message": "Merge pull request #10462 from espoon-voltti/node-26.15.1",
+                "date": "2026-12-18T07:10:11Z",
+                "author": "akheron"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
         "wrapper": {
           "repository": "Tampere/trevaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 2326,
               "title": "Porrastetaan massasähköpostien lähetys ja lähetetään muistutukset loma-ajan ilmoituksesta",
@@ -145,13 +316,13 @@
               "url": "https://github.com/Tampere/trevaka/pull/2326",
               "labels": []
             }
-          ]
+          ],
+          "pendingDeployment": []
         },
         "core": {
           "repository": "espoon-voltti/evaka",
           "deployed": [],
-          "inStaging": [],
-          "pendingDeployment": [
+          "inStaging": [
             {
               "number": 10464,
               "title": "Poistetaan `nodemon` dummy-idp:stä",
@@ -168,7 +339,8 @@
                 "core"
               ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -181,7 +353,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-21T05:37:28.729Z",
+            "checkedAt": "2026-12-21T05:44:51.484Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -200,7 +372,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-21T05:37:29.411Z",
+            "checkedAt": "2026-12-21T05:44:52.775Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -251,7 +423,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-21T05:37:38.412Z",
+            "checkedAt": "2026-12-21T05:45:02.947Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -270,7 +442,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-21T05:37:39.073Z",
+            "checkedAt": "2026-12-21T05:45:04.087Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
