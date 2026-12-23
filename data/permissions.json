@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:32:57.736Z",
+  "generatedAt": "2026-12-23T05:39:27.845Z",
   "sourceCommit": null,
   "roles": [
     "ADMIN",
@@ -60329,6 +60329,65 @@
             "ylojarvi": [],
             "hameenkyro": [],
             "oulu": [],
+            "turku": []
+          }
+        },
+        {
+          "name": "Action.Unit.READ_NEKKU_ORDER_SETTINGS",
+          "shortName": "READ_NEKKU_ORDER_SETTINGS",
+          "category": "Unit",
+          "crud": "READ",
+          "label": "READ_NEKKU_ORDER_SETTINGS",
+          "rolesAllowed": {
+            "espoo": [],
+            "tampere": [],
+            "nokia": [],
+            "kangasala": [],
+            "lempaala": [],
+            "orivesi": [],
+            "pirkkala": [],
+            "vesilahti": [],
+            "ylojarvi": [],
+            "hameenkyro": [],
+            "oulu": [
+              "ADMIN",
+              "UNIT_SUPERVISOR"
+            ],
+            "turku": []
+          },
+          "contextByRole": {
+            "espoo": {},
+            "tampere": {},
+            "nokia": {},
+            "kangasala": {},
+            "lempaala": {},
+            "orivesi": {},
+            "pirkkala": {},
+            "vesilahti": {},
+            "ylojarvi": {},
+            "hameenkyro": {},
+            "oulu": {
+              "ADMIN": [],
+              "UNIT_SUPERVISOR": [
+                "inUnit"
+              ]
+            },
+            "turku": {}
+          },
+          "contextNotes": {
+            "espoo": [],
+            "tampere": [],
+            "nokia": [],
+            "kangasala": [],
+            "lempaala": [],
+            "orivesi": [],
+            "pirkkala": [],
+            "vesilahti": [],
+            "ylojarvi": [],
+            "hameenkyro": [],
+            "oulu": [
+              "inUnit"
+            ],
             "turku": []
           }
         },
