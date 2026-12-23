@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:06:20.353Z",
+  "generatedAt": "2026-12-23T07:17:56.345Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-23T07:05:33.479Z",
+            "checkedAt": "2026-12-23T07:17:10.705Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-23T07:05:34.266Z",
+            "checkedAt": "2026-12-23T07:17:11.309Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -98,7 +98,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-23T07:05:37.380Z",
+            "checkedAt": "2026-12-23T07:17:13.872Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -123,25 +123,197 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-23T07:05:47.544Z",
+            "checkedAt": "2026-12-23T07:17:22.404Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
-              "shortSha": "e8900ed",
-              "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
-              "date": "2026-12-21T22:12:46Z",
+              "sha": "82aac1894ba3bcd3ea771e758f0527c01efd492b",
+              "shortSha": "82aac18",
+              "message": "Merge pull request #2330 from Tampere/dependabot/submodules/evaka-15c6023",
+              "date": "2026-12-22T22:13:00Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
-              "shortSha": "6ffc97c",
-              "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
-              "date": "2026-12-21T06:26:24Z",
+              "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+              "shortSha": "15c6023",
+              "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+              "date": "2026-12-22T13:09:00Z",
               "author": "akheron"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-23T07:17:22.404Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "82aac1894ba3bcd3ea771e758f0527c01efd492b",
+                "shortSha": "82aac18",
+                "message": "Merge pull request #2330 from Tampere/dependabot/submodules/evaka-15c6023",
+                "date": "2026-12-22T22:13:00Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+                "shortSha": "15c6023",
+                "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+                "date": "2026-12-22T13:09:00Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-23T07:17:23.461Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-23T07:17:24.606Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-23T07:17:25.547Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "82aac1894ba3bcd3ea771e758f0527c01efd492b",
+                "shortSha": "82aac18",
+                "message": "Merge pull request #2330 from Tampere/dependabot/submodules/evaka-15c6023",
+                "date": "2026-12-22T22:13:00Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+                "shortSha": "15c6023",
+                "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+                "date": "2026-12-22T13:09:00Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-23T07:17:26.523Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-23T07:17:27.364Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-23T07:17:28.254Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-23T07:17:29.215Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "e8900edeae6600e2d45936e0080e4e48c4e59e2b",
+                "shortSha": "e8900ed",
+                "message": "Merge pull request #2329 from Tampere/dependabot/submodules/evaka-6ffc97c",
+                "date": "2026-12-21T22:12:46Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+                "shortSha": "6ffc97c",
+                "message": "Merge pull request #10505 from espoon-voltti/renovate/helmet-9.x",
+                "date": "2026-12-21T06:26:24Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-23T07:17:30.147Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "82aac1894ba3bcd3ea771e758f0527c01efd492b",
+                "shortSha": "82aac18",
+                "message": "Merge pull request #2330 from Tampere/dependabot/submodules/evaka-15c6023",
+                "date": "2026-12-22T22:13:00Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+                "shortSha": "15c6023",
+                "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+                "date": "2026-12-22T13:09:00Z",
+                "author": "akheron"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
@@ -169,24 +341,6 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
-            {
-              "number": 10464,
-              "title": "Poistetaan `nodemon` dummy-idp:stä",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T09:15:38Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10464",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ],
-          "pendingDeployment": [
             {
               "number": 10451,
               "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
@@ -237,8 +391,25 @@
                 "core",
                 "not-visible"
               ]
+            },
+            {
+              "number": 10464,
+              "title": "Poistetaan `nodemon` dummy-idp:stä",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T09:15:38Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10464",
+              "labels": [
+                "tech",
+                "core"
+              ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -251,7 +422,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-23T07:06:12.951Z",
+            "checkedAt": "2026-12-23T07:17:49.127Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -270,7 +441,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-23T07:06:13.908Z",
+            "checkedAt": "2026-12-23T07:17:49.998Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -357,7 +528,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-23T07:06:16.721Z",
+            "checkedAt": "2026-12-23T07:17:53.269Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -376,7 +547,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-23T07:06:17.474Z",
+            "checkedAt": "2026-12-23T07:17:53.949Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
