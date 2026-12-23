@@ -1,6 +1,327 @@
 {
   "events": [
     {
+      "id": "2026-12-23T10:35:17.346Z_espoo-prod_core",
+      "environmentId": "espoo-prod",
+      "cityGroupId": "espoo",
+      "detectedAt": "2026-12-23T10:35:17.346Z",
+      "previousCommit": {
+        "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+        "shortSha": "6ffc97c",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+        "date": "2026-12-22T13:09:00Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10466,
+          "title": "Korjataan `mise install-prompt`:in asentama PS1 Ghostty:ssä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T13:09:02Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10466",
+          "labels": [
+            "no-changelog"
+          ]
+        },
+        {
+          "number": 10496,
+          "title": "Update dependency oxlint to v1.98.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-22T12:17:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10496",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10451,
+          "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-22T12:10:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10451",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10516,
+          "title": "Muutoksia Kangasalan eskarilaisten exporttiin",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T11:38:40Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10516",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10423,
+          "title": "Migratoidaan muistiinpanojen audit-lokitus uuteen malliin",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-12-22T07:38:13Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10423",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-23T10:36:05.402Z_oulu-prod_core",
+      "environmentId": "oulu-prod",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-23T10:36:05.402Z",
+      "previousCommit": {
+        "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+        "shortSha": "6ffc97c",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+        "date": "2026-12-22T13:09:00Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10466,
+          "title": "Korjataan `mise install-prompt`:in asentama PS1 Ghostty:ssä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T13:09:02Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10466",
+          "labels": [
+            "no-changelog"
+          ]
+        },
+        {
+          "number": 10496,
+          "title": "Update dependency oxlint to v1.98.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-22T12:17:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10496",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10451,
+          "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-22T12:10:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10451",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10516,
+          "title": "Muutoksia Kangasalan eskarilaisten exporttiin",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T11:38:40Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10516",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10423,
+          "title": "Migratoidaan muistiinpanojen audit-lokitus uuteen malliin",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-12-22T07:38:13Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10423",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-23T10:36:11.829Z_turku-prod_core",
+      "environmentId": "turku-prod",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-23T10:36:11.829Z",
+      "previousCommit": {
+        "sha": "6ffc97ca0426248fb4c6eb943dc7653229bfcced",
+        "shortSha": "6ffc97c",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "Merge pull request #10466 from espoon-voltti/fix-shell-prompt-in-ghostty",
+        "date": "2026-12-22T13:09:00Z",
+        "author": "akheron"
+      },
+      "includedPRs": [
+        {
+          "number": 10466,
+          "title": "Korjataan `mise install-prompt`:in asentama PS1 Ghostty:ssä",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T13:09:02Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10466",
+          "labels": [
+            "no-changelog"
+          ]
+        },
+        {
+          "number": 10496,
+          "title": "Update dependency oxlint to v1.98.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-22T12:17:29Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10496",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10451,
+          "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
+          "author": "akheron",
+          "authorName": "Petri Lehtinen",
+          "mergedAt": "2026-12-22T12:10:11Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10451",
+          "labels": [
+            "bugfix",
+            "core",
+            "employee-mobile"
+          ]
+        },
+        {
+          "number": 10516,
+          "title": "Muutoksia Kangasalan eskarilaisten exporttiin",
+          "author": "akheron",
+          "authorName": null,
+          "mergedAt": "2026-12-22T11:38:40Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10516",
+          "labels": [
+            "enhancement",
+            "seutu",
+            "not-visible"
+          ]
+        },
+        {
+          "number": 10423,
+          "title": "Migratoidaan muistiinpanojen audit-lokitus uuteen malliin",
+          "author": "tomuli",
+          "authorName": "Samuli Toivonen",
+          "mergedAt": "2026-12-22T07:38:13Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10423",
+          "labels": [
+            "tech",
+            "core",
+            "not-visible"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-23T07:17:35.047Z_tampere-test_wrapper",
       "environmentId": "tampere-test",
       "cityGroupId": "tampere-region",
