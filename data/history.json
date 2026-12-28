@@ -1,6 +1,528 @@
 {
   "events": [
     {
+      "id": "2026-12-28T10:20:06.711Z_espoo-prod_core",
+      "environmentId": "espoo-prod",
+      "cityGroupId": "espoo",
+      "detectedAt": "2026-12-28T10:20:06.711Z",
+      "previousCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+        "shortSha": "0d0b3ae",
+        "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+        "date": "2026-12-26T23:47:05Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10531,
+          "title": "Update dependency oxfmt to v0.84.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T23:47:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10531",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10528,
+          "title": "Update dependency @vitejs/plugin-legacy to v8.2.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10528",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10529,
+          "title": "Update dependency vite to v8.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:25Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10529",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10524,
+          "title": "Update dependency typescript to v7.1.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T06:25:54Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10524",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10517,
+          "title": "Update dependency org.wiremock.integrations:wiremock-spring-boot to v4.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10517",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10519,
+          "title": "Update dependency tar to v8.1.12",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:28Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10519",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10520,
+          "title": "Update dependency tsrs to v7.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:00Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10520",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10518,
+          "title": "Update dependency react-chartjs-2 to v6.0.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:28:42Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10518",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10362,
+          "title": "Esiopetusajat ja Nekku-vähennysprosentti näkyviin päiväkodin johtajille Oulussa",
+          "author": "Wnt",
+          "authorName": null,
+          "mergedAt": "2026-12-23T05:33:09Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10362",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-28T10:20:56.917Z_oulu-prod_core",
+      "environmentId": "oulu-prod",
+      "cityGroupId": "oulu",
+      "detectedAt": "2026-12-28T10:20:56.917Z",
+      "previousCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+        "shortSha": "0d0b3ae",
+        "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+        "date": "2026-12-26T23:47:05Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10531,
+          "title": "Update dependency oxfmt to v0.84.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T23:47:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10531",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10528,
+          "title": "Update dependency @vitejs/plugin-legacy to v8.2.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10528",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10529,
+          "title": "Update dependency vite to v8.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:25Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10529",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10524,
+          "title": "Update dependency typescript to v7.1.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T06:25:54Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10524",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10517,
+          "title": "Update dependency org.wiremock.integrations:wiremock-spring-boot to v4.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10517",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10519,
+          "title": "Update dependency tar to v8.1.12",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:28Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10519",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10520,
+          "title": "Update dependency tsrs to v7.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:00Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10520",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10518,
+          "title": "Update dependency react-chartjs-2 to v6.0.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:28:42Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10518",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10362,
+          "title": "Esiopetusajat ja Nekku-vähennysprosentti näkyviin päiväkodin johtajille Oulussa",
+          "author": "Wnt",
+          "authorName": "Jonni Madekivi",
+          "mergedAt": "2026-12-23T05:33:09Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10362",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
+      "id": "2026-12-28T10:21:06.792Z_turku-prod_core",
+      "environmentId": "turku-prod",
+      "cityGroupId": "turku",
+      "detectedAt": "2026-12-28T10:21:06.792Z",
+      "previousCommit": {
+        "sha": "15c6023b2748179ae36e1ab836aa78dc3b468e53",
+        "shortSha": "15c6023",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+        "shortSha": "0d0b3ae",
+        "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+        "date": "2026-12-26T23:47:05Z",
+        "author": "renovate[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 10531,
+          "title": "Update dependency oxfmt to v0.84.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T23:47:06Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10531",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10528,
+          "title": "Update dependency @vitejs/plugin-legacy to v8.2.6",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:37Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10528",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10529,
+          "title": "Update dependency vite to v8.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T10:49:25Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10529",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10524,
+          "title": "Update dependency typescript to v7.1.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T06:25:54Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10524",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10517,
+          "title": "Update dependency org.wiremock.integrations:wiremock-spring-boot to v4.4.5",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:44Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10517",
+          "labels": [
+            "dependencies",
+            "service"
+          ]
+        },
+        {
+          "number": 10519,
+          "title": "Update dependency tar to v8.1.12",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:28Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10519",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10520,
+          "title": "Update dependency tsrs to v7.1.0",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:29:00Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10520",
+          "labels": [
+            "dependencies",
+            "apigw",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10518,
+          "title": "Update dependency react-chartjs-2 to v6.0.2",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-26T03:28:42Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10518",
+          "labels": [
+            "dependencies",
+            "frontend"
+          ]
+        },
+        {
+          "number": 10362,
+          "title": "Esiopetusajat ja Nekku-vähennysprosentti näkyviin päiväkodin johtajille Oulussa",
+          "author": "Wnt",
+          "authorName": null,
+          "mergedAt": "2026-12-23T05:33:09Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10362",
+          "labels": [
+            "enhancement",
+            "oulu",
+            "employee"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true
+    },
+    {
       "id": "2026-12-28T06:00:44.780Z_tampere-test_wrapper",
       "environmentId": "tampere-test",
       "cityGroupId": "tampere-region",
