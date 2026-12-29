@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:48:39.310Z",
+  "generatedAt": "2026-12-29T05:56:28.595Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-29T05:47:34.487Z",
+            "checkedAt": "2026-12-29T05:55:21.695Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-29T05:47:35.384Z",
+            "checkedAt": "2026-12-29T05:55:22.470Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -177,7 +177,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-29T05:47:41.150Z",
+            "checkedAt": "2026-12-29T05:55:27.577Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -202,25 +202,197 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-29T05:47:51.862Z",
+            "checkedAt": "2026-12-29T05:55:38.666Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
-              "shortSha": "8db2454",
-              "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
-              "date": "2026-12-27T22:13:14Z",
+              "sha": "bed6cf80e8d4cd4d55c985daffbfe01872b4feca",
+              "shortSha": "bed6cf8",
+              "message": "Merge pull request #2334 from Tampere/dependabot/submodules/evaka-d4b255f",
+              "date": "2026-12-28T22:12:22Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
-              "shortSha": "0d0b3ae",
-              "message": "Update dependency oxfmt to v0.84.0 (#10531)",
-              "date": "2026-12-26T23:47:05Z",
-              "author": "renovate[bot]"
+              "sha": "d4b255ff094aa0718e966eba5ac1596c9f9953a4",
+              "shortSha": "d4b255f",
+              "message": "Merge pull request #10461 from espoon-voltti/remove-legacy-application-editor",
+              "date": "2026-12-28T11:02:49Z",
+              "author": "akheron"
             }
           },
-          "versionMismatch": false,
-          "mismatchDetails": []
+          "versionMismatch": true,
+          "mismatchDetails": [
+            {
+              "instanceDomain": "test-varhaiskasvatus.tampere.fi",
+              "checkedAt": "2026-12-29T05:55:38.666Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "bed6cf80e8d4cd4d55c985daffbfe01872b4feca",
+                "shortSha": "bed6cf8",
+                "message": "Merge pull request #2334 from Tampere/dependabot/submodules/evaka-d4b255f",
+                "date": "2026-12-28T22:12:22Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "d4b255ff094aa0718e966eba5ac1596c9f9953a4",
+                "shortSha": "d4b255f",
+                "message": "Merge pull request #10461 from espoon-voltti/remove-legacy-application-editor",
+                "date": "2026-12-28T11:02:49Z",
+                "author": "akheron"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.hameenkyro.fi",
+              "checkedAt": "2026-12-29T05:55:40.330Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.kangasala.fi",
+              "checkedAt": "2026-12-29T05:55:41.545Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.lempaala.fi",
+              "checkedAt": "2026-12-29T05:55:42.831Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.nokiankaupunki.fi",
+              "checkedAt": "2026-12-29T05:55:44.110Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.orivesi.fi",
+              "checkedAt": "2026-12-29T05:55:45.376Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.pirkkala.fi",
+              "checkedAt": "2026-12-29T05:55:46.531Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.vesilahti.fi",
+              "checkedAt": "2026-12-29T05:55:47.833Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            },
+            {
+              "instanceDomain": "test-evaka.ylojarvi.fi",
+              "checkedAt": "2026-12-29T05:55:48.962Z",
+              "status": "ok",
+              "wrapperCommit": {
+                "sha": "8db2454b34e02eb1d949aed2eafd391a8c78afcc",
+                "shortSha": "8db2454",
+                "message": "Merge pull request #2333 from Tampere/dependabot/submodules/evaka-0d0b3ae",
+                "date": "2026-12-27T22:13:14Z",
+                "author": "github-actions[bot]"
+              },
+              "coreCommit": {
+                "sha": "0d0b3aedde0a133de6f6a8006c1a654621885d39",
+                "shortSha": "0d0b3ae",
+                "message": "Update dependency oxfmt to v0.84.0 (#10531)",
+                "date": "2026-12-26T23:47:05Z",
+                "author": "renovate[bot]"
+              }
+            }
+          ]
         }
       ],
       "prTracks": {
@@ -248,75 +420,6 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
-            {
-              "number": 10451,
-              "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-22T12:10:11Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10451",
-              "labels": [
-                "bugfix",
-                "core",
-                "employee-mobile"
-              ]
-            },
-            {
-              "number": 10516,
-              "title": "Muutoksia Kangasalan eskarilaisten exporttiin",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-22T11:38:40Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10516",
-              "labels": [
-                "enhancement",
-                "seutu",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10423,
-              "title": "Migratoidaan muistiinpanojen audit-lokitus uuteen malliin",
-              "author": "tomuli",
-              "authorName": "Samuli Toivonen",
-              "mergedAt": "2026-12-22T07:38:13Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10423",
-              "labels": [
-                "tech",
-                "core",
-                "not-visible"
-              ]
-            },
-            {
-              "number": 10464,
-              "title": "Poistetaan `nodemon` dummy-idp:stä",
-              "author": "akheron",
-              "authorName": "Petri Lehtinen",
-              "mergedAt": "2026-12-18T09:15:38Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10464",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ],
-          "pendingDeployment": [
             {
               "number": 10461,
               "title": "Poistetaan vanha henkilökunnan hakemuseditori",
@@ -429,8 +532,76 @@
                 "tech",
                 "core"
               ]
+            },
+            {
+              "number": 10451,
+              "title": "Korjataan race henkilökunnan mobiilin poissaolon merkinnässä",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-22T12:10:11Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10451",
+              "labels": [
+                "bugfix",
+                "core",
+                "employee-mobile"
+              ]
+            },
+            {
+              "number": 10516,
+              "title": "Muutoksia Kangasalan eskarilaisten exporttiin",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-22T11:38:40Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10516",
+              "labels": [
+                "enhancement",
+                "seutu",
+                "not-visible"
+              ]
+            },
+            {
+              "number": 10423,
+              "title": "Migratoidaan muistiinpanojen audit-lokitus uuteen malliin",
+              "author": "tomuli",
+              "authorName": "Samuli Toivonen",
+              "mergedAt": "2026-12-22T07:38:13Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10423",
+              "labels": [
+                "tech",
+                "core",
+                "not-visible"
+              ]
+            },
+            {
+              "number": 10464,
+              "title": "Poistetaan `nodemon` dummy-idp:stä",
+              "author": "akheron",
+              "authorName": "Petri Lehtinen",
+              "mergedAt": "2026-12-18T09:15:38Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10464",
+              "labels": [
+                "tech",
+                "core"
+              ]
             }
-          ]
+          ],
+          "pendingDeployment": []
         }
       }
     },
@@ -443,7 +614,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-29T05:48:25.846Z",
+            "checkedAt": "2026-12-29T05:56:15.844Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -462,7 +633,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-29T05:48:26.806Z",
+            "checkedAt": "2026-12-29T05:56:17.340Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -610,7 +781,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-29T05:48:32.714Z",
+            "checkedAt": "2026-12-29T05:56:22.688Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -629,7 +800,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-29T05:48:33.554Z",
+            "checkedAt": "2026-12-29T05:56:23.596Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
