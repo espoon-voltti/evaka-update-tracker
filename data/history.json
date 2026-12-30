@@ -1,6 +1,104 @@
 {
   "events": [
     {
+      "id": "2026-12-30T06:14:53.072Z_tampere-test_wrapper",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-30T06:14:53.072Z",
+      "previousCommit": {
+        "sha": "bed6cf80e8d4cd4d55c985daffbfe01872b4feca",
+        "shortSha": "bed6cf8",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "1767dae6bd3c486e51e8095344e33d35201b3012",
+        "shortSha": "1767dae",
+        "message": "Merge pull request #2335 from Tampere/dependabot/submodules/evaka-03cc85c",
+        "date": "2026-12-29T22:12:33Z",
+        "author": "github-actions[bot]"
+      },
+      "includedPRs": [
+        {
+          "number": 2335,
+          "title": "Build(deps): Bump evaka from `d4b255f` to `03cc85c`",
+          "author": "dependabot[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-29T22:12:33Z",
+          "repository": "Tampere/trevaka",
+          "repoType": "wrapper",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/Tampere/trevaka/pull/2335",
+          "labels": [
+            "dependencies",
+            "submodules"
+          ]
+        }
+      ],
+      "repoType": "wrapper",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
+      "id": "2026-12-30T06:14:53.072Z_tampere-test_core",
+      "environmentId": "tampere-test",
+      "cityGroupId": "tampere-region",
+      "detectedAt": "2026-12-30T06:14:53.072Z",
+      "previousCommit": {
+        "sha": "d4b255ff094aa0718e966eba5ac1596c9f9953a4",
+        "shortSha": "d4b255f",
+        "message": "",
+        "date": "",
+        "author": ""
+      },
+      "newCommit": {
+        "sha": "03cc85c8642fb4f1958eb4f8b69f83917b741505",
+        "shortSha": "03cc85c",
+        "message": "Merge pull request #10541 from espoon-voltti/apigw-access-log-headers",
+        "date": "2026-12-29T12:04:11Z",
+        "author": "terolaakso-reaktor"
+      },
+      "includedPRs": [
+        {
+          "number": 10541,
+          "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
+          "author": "terolaakso-reaktor",
+          "authorName": "Tero Laakso",
+          "mergedAt": "2026-12-29T12:04:12Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": false,
+          "isHidden": false,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10541",
+          "labels": [
+            "tech",
+            "core"
+          ]
+        },
+        {
+          "number": 10540,
+          "title": "Update dependency node-forge to v1.5.0 [SECURITY]",
+          "author": "renovate[bot]",
+          "authorName": null,
+          "mergedAt": "2026-12-28T23:10:23Z",
+          "repository": "espoon-voltti/evaka",
+          "repoType": "core",
+          "isBot": true,
+          "isHidden": true,
+          "url": "https://github.com/espoon-voltti/evaka/pull/10540",
+          "labels": [
+            "dependencies",
+            "apigw"
+          ]
+        }
+      ],
+      "repoType": "core",
+      "isDefaultBranch": true,
+      "branch": null
+    },
+    {
       "id": "2026-12-30T02:10:35.776Z_espoo-staging_core",
       "environmentId": "espoo-staging",
       "cityGroupId": "espoo",

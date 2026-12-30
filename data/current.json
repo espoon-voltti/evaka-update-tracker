@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:01:57.781Z",
+  "generatedAt": "2026-12-30T06:15:20.314Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,7 +10,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-30T06:01:03.958Z",
+            "checkedAt": "2026-12-30T06:14:26.992Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-30T06:01:04.769Z",
+            "checkedAt": "2026-12-30T06:14:27.997Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -80,7 +80,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-30T06:01:06.475Z",
+            "checkedAt": "2026-12-30T06:14:29.609Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -105,21 +105,21 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-30T06:01:18.031Z",
+            "checkedAt": "2026-12-30T06:14:39.193Z",
             "status": "ok",
             "wrapperCommit": {
-              "sha": "bed6cf80e8d4cd4d55c985daffbfe01872b4feca",
-              "shortSha": "bed6cf8",
-              "message": "Merge pull request #2334 from Tampere/dependabot/submodules/evaka-d4b255f",
-              "date": "2026-12-28T22:12:22Z",
+              "sha": "1767dae6bd3c486e51e8095344e33d35201b3012",
+              "shortSha": "1767dae",
+              "message": "Merge pull request #2335 from Tampere/dependabot/submodules/evaka-03cc85c",
+              "date": "2026-12-29T22:12:33Z",
               "author": "github-actions[bot]"
             },
             "coreCommit": {
-              "sha": "d4b255ff094aa0718e966eba5ac1596c9f9953a4",
-              "shortSha": "d4b255f",
-              "message": "Merge pull request #10461 from espoon-voltti/remove-legacy-application-editor",
-              "date": "2026-12-28T11:02:49Z",
-              "author": "akheron"
+              "sha": "03cc85c8642fb4f1958eb4f8b69f83917b741505",
+              "shortSha": "03cc85c",
+              "message": "Merge pull request #10541 from espoon-voltti/apigw-access-log-headers",
+              "date": "2026-12-29T12:04:11Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -151,6 +151,22 @@
           "repository": "espoon-voltti/evaka",
           "deployed": [],
           "inStaging": [
+            {
+              "number": 10541,
+              "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
+              "author": "terolaakso-reaktor",
+              "authorName": "Tero Laakso",
+              "mergedAt": "2026-12-29T12:04:12Z",
+              "repository": "espoon-voltti/evaka",
+              "repoType": "core",
+              "isBot": false,
+              "isHidden": false,
+              "url": "https://github.com/espoon-voltti/evaka/pull/10541",
+              "labels": [
+                "tech",
+                "core"
+              ]
+            },
             {
               "number": 10461,
               "title": "Poistetaan vanha henkilökunnan hakemuseditori",
@@ -332,24 +348,7 @@
               ]
             }
           ],
-          "pendingDeployment": [
-            {
-              "number": 10541,
-              "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
-              "author": "terolaakso-reaktor",
-              "authorName": "Tero Laakso",
-              "mergedAt": "2026-12-29T12:04:12Z",
-              "repository": "espoon-voltti/evaka",
-              "repoType": "core",
-              "isBot": false,
-              "isHidden": false,
-              "url": "https://github.com/espoon-voltti/evaka/pull/10541",
-              "labels": [
-                "tech",
-                "core"
-              ]
-            }
-          ]
+          "pendingDeployment": []
         }
       }
     },
@@ -362,7 +361,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-30T06:01:51.775Z",
+            "checkedAt": "2026-12-30T06:15:15.422Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -381,7 +380,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-30T06:01:52.869Z",
+            "checkedAt": "2026-12-30T06:15:16.213Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -432,7 +431,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-30T06:01:54.736Z",
+            "checkedAt": "2026-12-30T06:15:17.917Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -451,7 +450,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-30T06:01:55.870Z",
+            "checkedAt": "2026-12-30T06:15:18.757Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
