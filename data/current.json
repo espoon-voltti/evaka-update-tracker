@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:24:26.364Z",
+  "generatedAt": "2026-12-30T10:30:51.524Z",
   "cityGroups": [
     {
       "id": "espoo",
@@ -10,15 +10,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-30T10:23:33.565Z",
+            "checkedAt": "2026-12-30T10:29:57.656Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "7bf58f05d645efc837cdb9e2e0a5d1e47bbcf24c",
-              "shortSha": "7bf58f0",
-              "message": "Update dependency node-forge to v1.5.0 [SECURITY] (#10540)",
-              "date": "2026-12-28T23:10:22Z",
-              "author": "renovate[bot]"
+              "sha": "03cc85c8642fb4f1958eb4f8b69f83917b741505",
+              "shortSha": "03cc85c",
+              "message": "Merge pull request #10541 from espoon-voltti/apigw-access-log-headers",
+              "date": "2026-12-29T12:04:11Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -29,7 +29,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging.espoonvarhaiskasvatus.fi",
-            "checkedAt": "2026-12-30T10:23:34.419Z",
+            "checkedAt": "2026-12-30T10:29:59.213Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -48,8 +48,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10541,
               "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
@@ -67,6 +66,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -80,7 +80,7 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-30T10:23:35.945Z",
+            "checkedAt": "2026-12-30T10:30:00.840Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "110a27ec8b91ee6d4c5fc0fba5e8fe5ba46f802f",
@@ -105,7 +105,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "test-varhaiskasvatus.tampere.fi",
-            "checkedAt": "2026-12-30T10:23:45.905Z",
+            "checkedAt": "2026-12-30T10:30:11.391Z",
             "status": "ok",
             "wrapperCommit": {
               "sha": "1767dae6bd3c486e51e8095344e33d35201b3012",
@@ -361,15 +361,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-30T10:24:20.718Z",
+            "checkedAt": "2026-12-30T10:30:44.941Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "7bf58f05d645efc837cdb9e2e0a5d1e47bbcf24c",
-              "shortSha": "7bf58f0",
-              "message": "Update dependency node-forge to v1.5.0 [SECURITY] (#10540)",
-              "date": "2026-12-28T23:10:22Z",
-              "author": "renovate[bot]"
+              "sha": "03cc85c8642fb4f1958eb4f8b69f83917b741505",
+              "shortSha": "03cc85c",
+              "message": "Merge pull request #10541 from espoon-voltti/apigw-access-log-headers",
+              "date": "2026-12-29T12:04:11Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -380,7 +380,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-varhaiskasvatus.ouka.fi",
-            "checkedAt": "2026-12-30T10:24:22.128Z",
+            "checkedAt": "2026-12-30T10:30:46.443Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -399,8 +399,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10541,
               "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
@@ -418,6 +417,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
@@ -431,15 +431,15 @@
           "type": "production",
           "version": {
             "instanceDomain": "evaka.turku.fi",
-            "checkedAt": "2026-12-30T10:24:23.829Z",
+            "checkedAt": "2026-12-30T10:30:48.575Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
-              "sha": "7bf58f05d645efc837cdb9e2e0a5d1e47bbcf24c",
-              "shortSha": "7bf58f0",
-              "message": "Update dependency node-forge to v1.5.0 [SECURITY] (#10540)",
-              "date": "2026-12-28T23:10:22Z",
-              "author": "renovate[bot]"
+              "sha": "03cc85c8642fb4f1958eb4f8b69f83917b741505",
+              "shortSha": "03cc85c",
+              "message": "Merge pull request #10541 from espoon-voltti/apigw-access-log-headers",
+              "date": "2026-12-29T12:04:11Z",
+              "author": "terolaakso-reaktor"
             }
           },
           "versionMismatch": false,
@@ -450,7 +450,7 @@
           "type": "staging",
           "version": {
             "instanceDomain": "staging-evaka.turku.fi",
-            "checkedAt": "2026-12-30T10:24:24.502Z",
+            "checkedAt": "2026-12-30T10:30:49.865Z",
             "status": "ok",
             "wrapperCommit": null,
             "coreCommit": {
@@ -469,8 +469,7 @@
         "wrapper": null,
         "core": {
           "repository": "espoon-voltti/evaka",
-          "deployed": [],
-          "inStaging": [
+          "deployed": [
             {
               "number": 10541,
               "title": "Yhtenäistetään apigw:n access-lokit ja jätetään HTTP-otsakkeet pois",
@@ -488,6 +487,7 @@
               ]
             }
           ],
+          "inStaging": [],
           "pendingDeployment": []
         }
       }
